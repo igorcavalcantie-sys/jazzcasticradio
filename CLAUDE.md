@@ -35,3 +35,7 @@ Planos detalhados: `instagram/`, `locucao/` (inclui `spots-comerciais.md`) e `pr
 
 ## Taaqui
 A automação usa a biblioteca musical da Taaqui. O ao vivo é feito pelo **WebDJ**, que **não acessa** a biblioteca da Taaqui (confirmado): Igor precisa baixar e subir as músicas. Voice tracking na automação é a alternativa para dias sem ao vivo. Recomendar sempre fontes legais (nunca rippers de YouTube/streaming). ECAD: músicas tocadas no WebDJ ao vivo já são cobertas pela Taaqui, sem custo extra (confirmado por Igor). Não levantar mais essa questão.
+
+## Série "Jazzcastic na Estrada"
+Gameplay de GTA 6 do próprio Igor (sem música, só o carro) + narração de Igor como locutor da Jazzcastic, em PT e EN. Cada episódio também é peça de portfólio. Tom da rádio: elegante e com humor leve, sem caricatura de gângster. O canal de GTA é um projeto paralelo, com identidade própria.
+Plano atual: `plano-retomada-dez26-jan27.md` (viagem de 18/12 a 04/01; posts programados).
