@@ -90,14 +90,15 @@ Clipes de gameplay de GTA 6 (do Igor, sem música, só o carro rodando) + a voz 
 
 ---
 
-## Semana de produção (14 a 17/12)
+## Produção em 2 dias (14 e 15/12)
+Quinta (17/12) é pré-viagem: cachorros na creche, mala, câmera de segurança. **Nada de Jazzcastic.** Quarta (16/12) fica de folga/reserva, caso algo atrase.
 
 | Dia | Tarefa | Tempo |
 |---|---|---|
-| **Seg 14** | Escolher 6 clipes do GTA (40–60s cada, de preferência à noite, na estrada, perto da praia) e renomear: `PT1_clip`, `PT2_clip`… | 30 min |
-| **Ter 15** | **Gravação:** os 6 roteiros, 3 takes de cada. Fifine a 10–15 cm, WAV, 5s de silêncio no início. | 1h |
-| **Qua 16** | **Edição:** montar o template no PT 1 e duplicar para os outros 5. | 2–3h |
-| **Qui 17** | **Agendar tudo** (Instagram e YouTube). Depois, mala. | 45 min |
+| **Seg 14** | Escolher os clipes do GTA (40–60s cada, de preferência à noite) + **gravar** os roteiros, 3 takes de cada (Fifine a 10–15 cm, WAV, 5s de silêncio no início) | ~1h30 |
+| **Ter 15** | **Editar** (montar o template no PT 1 e duplicar) + **agendar tudo** no Instagram e no YouTube | ~3h |
+
+**Versão mínima (se o tempo apertar):** faça só os 4 essenciais, que têm data: **PT 1, EN 1, Plantão de Natal e Virada do ano**. A Funilaria e o Car Wash ficam para janeiro (são ótimos para o portfólio do mesmo jeito).
 
 ### Como agendar
 - **Instagram:** na tela final de publicação do Reel → **Opções avançadas / Programar** → escolher data e hora. Funciona em conta profissional (criador ou empresa). Também dá para usar o **Meta Business Suite** no computador.
