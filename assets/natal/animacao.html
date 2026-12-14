@@ -119,6 +119,14 @@ svg{position:absolute;inset:0}
  <g id="snow"></g>
  <text class="T" x="540" y="880" text-anchor="middle" font-size="84" style="fill:#1a140c">PENSA EM NEVE</text>
 </g>
+<!-- S8 feliz natal -->
+<g id="s8">
+ <path id="wire2" d="M40 160 Q270 250 540 170 Q810 90 1040 180" fill="none" stroke="#3a2f22" stroke-width="4"/>
+ <g id="bulbs2"></g>
+ <polygon transform="translate(540,420) scale(2.4)" points="0,-40 11,-12 41,-12 17,6 26,35 0,18 -26,35 -17,6 -41,-12 -11,-12" fill="#c99a3c"/>
+ <text x="540" y="700" text-anchor="middle" font-family="Play" font-size="130" fill="#e8dabc">Feliz Natal</text>
+ <text class="S" x="540" y="790" text-anchor="middle" font-size="48">da Jazzcastic pra você</text>
+</g>
 </svg></div>
 <script>
 const NS='http://www.w3.org/2000/svg';
@@ -126,7 +134,7 @@ function mk(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const
 // bulbs
 const bulbs=[];const wire=document.getElementById('wire');const L=wire.getTotalLength();
 const cols=['#c8553d','#c99a3c','#3f6b4a','#e8dabc'];
-for(let i=0;i<14;i++){const p=wire.getPointAtLength(L*(i+.5)/14);bulbs.push(mk('circle',{cx:p.x,cy:p.y+16,r:14,fill:cols[i%4]},document.getElementById('bulbs')))}
+for(const [w,g] of [['wire','bulbs'],['wire2','bulbs2']]){const ww=document.getElementById(w),LL=ww.getTotalLength();for(let i=0;i<14;i++){const p=ww.getPointAtLength(LL*(i+.5)/14);bulbs.push(mk('circle',{cx:p.x,cy:p.y+16,r:14,fill:cols[i%4]},document.getElementById(g)))}}
 for(const id of ['s2rays','s4rays']){const g=document.getElementById(id);const r0=id=='s2rays'?135:170,r1=id=='s2rays'?185:220;for(let i=0;i<8;i++){const a=i*Math.PI/4;mk('line',{x1:r0*Math.cos(a),y1:r0*Math.sin(a),x2:r1*Math.cos(a),y2:r1*Math.sin(a)},g)}}
 const notes=[];for(let i=0;i<4;i++)notes.push(mk('text',{'font-size':60,x:0,y:0},document.getElementById('notes')));notes.forEach(n=>n.textContent='♪');
 const sweat=[];for(let i=0;i<5;i++)sweat.push(mk('path',{d:'M0 0 q12 20 0 28 q-12 -8 0 -28z'},document.getElementById('sweat')));
