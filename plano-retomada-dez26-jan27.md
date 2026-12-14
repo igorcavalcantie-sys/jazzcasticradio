@@ -108,8 +108,9 @@ Quinta (17/12) é pré-viagem: cachorros na creche, mala, câmera de segurança.
 
 | Data | Instagram (Reel) | YouTube (Short) |
 |---|---|---|
+| **Seg 14/12, 19h** | **EN 1: Good evening, night drivers** (postado antes da viagem; foi o primeiro gravado) | mesmo vídeo |
 | Sex 18/12, 19h | PT 1: Boa noite, motorista | mesmo vídeo |
-| Seg 21/12, 19h | EN 1: Good evening, night drivers | mesmo vídeo |
+| Seg 21/12, 19h | *(livre: usar a Funilaria ou o Car Wash, se gravados)* | |
 | Qui 24/12, 17h | PT 2: Plantão de Natal | mesmo vídeo |
 | Dom 27/12, 19h | PT 4: Funilaria Lataria Nova | mesmo vídeo |
 | Ter 29/12, 19h | EN 2: Bright Side Car Wash | mesmo vídeo |
