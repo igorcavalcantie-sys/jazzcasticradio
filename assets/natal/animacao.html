@@ -1,0 +1,167 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Osw;src:url(../fonts/oswald-600.woff)}
+@font-face{font-family:OswL;src:url(../fonts/oswald-400.woff)}
+@font-face{font-family:Play;src:url(../fonts/playfair-700.woff)}
+@font-face{font-family:PlayI;src:url(../fonts/playfair-400i.woff)}
+html,body{margin:0;background:#070605}
+#st{width:1080px;height:960px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#1a140c 0%,#070605 70%)}
+svg{position:absolute;inset:0}
+.T{font-family:Osw;fill:#e8dabc;letter-spacing:4px}
+.S{font-family:PlayI;fill:#c99a3c}
+</style></head><body><div id="st"><svg viewBox="0 0 1080 960" id="svg">
+<defs>
+ <radialGradient id="sun"><stop offset="0" stop-color="#f3d27a"/><stop offset="1" stop-color="#c99a3c"/></radialGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#c99a3c" stop-opacity=".35"/><stop offset="1" stop-color="#c99a3c" stop-opacity="0"/></radialGradient>
+ <radialGradient id="fire"><stop offset="0" stop-color="#f3d27a"/><stop offset=".6" stop-color="#d9822b"/><stop offset="1" stop-color="#c8553d"/></radialGradient>
+ <g id="flk" stroke="#bcd7e3" stroke-width="6" stroke-linecap="round"><line x1="-40" y1="0" x2="40" y2="0"/><line x1="-20" y1="-35" x2="20" y2="35"/><line x1="-20" y1="35" x2="20" y2="-35"/></g>
+</defs>
+
+<!-- S1 rádio + luzes -->
+<g id="s1">
+ <path id="wire" d="M40 140 Q270 230 540 150 Q810 70 1040 160" fill="none" stroke="#3a2f22" stroke-width="4"/>
+ <g id="bulbs"></g>
+ <g transform="translate(540,470)">
+  <rect x="-260" y="-150" width="520" height="300" rx="40" fill="#2a2116" stroke="#c99a3c" stroke-width="6"/>
+  <rect x="-220" y="-110" width="250" height="220" rx="20" fill="#1a140c" stroke="#c99a3c" stroke-width="3"/>
+  <g stroke="#c99a3c" stroke-width="3" opacity=".6"><line x1="-200" y1="-70" x2="10" y2="-70"/><line x1="-200" y1="-35" x2="10" y2="-35"/><line x1="-200" y1="0" x2="10" y2="0"/><line x1="-200" y1="35" x2="10" y2="35"/><line x1="-200" y1="70" x2="10" y2="70"/></g>
+  <rect x="60" y="-110" width="160" height="70" rx="8" fill="#e8dabc"/>
+  <text x="140" y="-63" text-anchor="middle" font-family="Osw" font-size="34" fill="#1a140c">88.2</text>
+  <line id="needle" x1="100" y1="-105" x2="100" y2="-45" stroke="#c8553d" stroke-width="4"/>
+  <circle cx="100" cy="40" r="40" fill="#c99a3c"/><circle cx="190" cy="40" r="28" fill="#c99a3c"/>
+  <line id="knob" x1="100" y1="40" x2="100" y2="8" stroke="#1a140c" stroke-width="6"/>
+ </g>
+ <g id="notes" fill="#e8dabc"></g>
+ <text class="T" x="540" y="830" text-anchor="middle" font-size="90">PLANTÃO DE NATAL</text>
+ <text class="S" x="540" y="895" text-anchor="middle" font-size="40">Jazzcastic FM 88.2</text>
+</g>
+
+<!-- S2 árvore no calor -->
+<g id="s2">
+ <circle cx="830" cy="230" r="240" fill="url(#glow)"/>
+ <g id="s2rays" transform="translate(830,230)" stroke="#d9b25e" stroke-width="10" stroke-linecap="round"></g>
+ <circle cx="830" cy="230" r="110" fill="url(#sun)"/>
+ <g transform="translate(400,330)">
+  <polygon points="0,-180 -110,0 110,0" fill="#3f6b4a"/><polygon points="0,-110 -150,90 150,90" fill="#355c40"/><polygon points="0,-30 -190,190 190,190" fill="#2d4f37"/>
+  <rect x="-30" y="190" width="60" height="70" fill="#5a3d24"/>
+  <polygon points="0,-215 12,-185 44,-185 18,-166 28,-135 0,-154 -28,-135 -18,-166 -44,-185 -12,-185" fill="#c99a3c"/>
+  <g fill="#c8553d"><circle cx="-50" cy="40" r="14"/><circle cx="70" cy="120" r="14"/><circle cx="-90" cy="150" r="14"/></g>
+  <g fill="#e8dabc"><circle cx="30" cy="-40" r="12"/><circle cx="-20" cy="110" r="12"/><circle cx="120" cy="170" r="12"/></g>
+  <g id="sweat" fill="#8fb8c9"></g>
+ </g>
+ <text id="temp" class="T" x="830" y="560" text-anchor="middle" font-size="110">32°C</text>
+ <text class="T" x="540" y="830" text-anchor="middle" font-size="80">NATAL SEM NEVE?</text>
+</g>
+
+<!-- S3 lareira castanhas -->
+<g id="s3">
+ <rect x="240" y="200" width="600" height="440" fill="#2a2116" stroke="#c99a3c" stroke-width="6"/>
+ <rect x="200" y="170" width="680" height="40" fill="#c99a3c"/>
+ <rect x="340" y="320" width="400" height="320" fill="#0d0b09"/>
+ <g id="flames"></g>
+ <g fill="#5a3d24"><rect x="390" y="600" width="300" height="26" rx="13"/></g>
+ <g transform="translate(540,470)"><ellipse cx="0" cy="0" rx="110" ry="22" fill="#3a2f22" stroke="#c99a3c" stroke-width="4"/>
+  <g id="nuts" fill="#8a5a33" stroke="#5a3d24" stroke-width="3"></g></g>
+ <text class="S" x="540" y="790" text-anchor="middle" font-size="76" style="fill:#e8dabc">The Christmas Song</text>
+ <text class="T" x="540" y="860" text-anchor="middle" font-size="40" style="fill:#c99a3c">A MÚSICA DAS CASTANHAS NO FOGO</text>
+</g>
+
+<!-- S4 verão 1945 -->
+<g id="s4">
+ <circle cx="760" cy="300" r="300" fill="url(#glow)"/>
+ <g id="s4rays" transform="translate(760,300)" stroke="#d9b25e" stroke-width="10" stroke-linecap="round"></g>
+ <circle cx="760" cy="300" r="140" fill="url(#sun)"/>
+ <rect x="180" y="150" width="70" height="460" rx="35" fill="none" stroke="#e8dabc" stroke-width="8"/>
+ <rect id="merc" x="199" y="300" width="32" height="300" rx="16" fill="#c8553d"/>
+ <circle cx="215" cy="640" r="60" fill="#c8553d" stroke="#e8dabc" stroke-width="8"/>
+ <g fill="#e8dabc" font-family="OswL" font-size="30"><text x="275" y="315">35°</text><text x="275" y="455">20°</text><text x="275" y="595">0°</text></g>
+ <g stroke="#e8dabc" stroke-width="4"><line x1="250" y1="305" x2="268" y2="305"/><line x1="250" y1="445" x2="268" y2="445"/><line x1="250" y1="585" x2="268" y2="585"/></g>
+ <text id="yr" class="T" x="540" y="800" text-anchor="middle" font-size="96">VERÃO DE 1945</text>
+ <text class="S" x="540" y="870" text-anchor="middle" font-size="40">um dia de muito calor…</text>
+</g>
+
+<!-- S5 piano -->
+<g id="s5">
+ <g id="b1"><g fill="none" stroke="#e8dabc" stroke-width="5"><ellipse cx="330" cy="190" rx="150" ry="95"/><circle cx="380" cy="310" r="18"/><circle cx="405" cy="350" r="10"/></g>
+  <use href="#flk" transform="translate(290,190)"/><use href="#flk" transform="translate(385,195) scale(.6)"/><use href="#flk" transform="translate(345,135) scale(.4)"/></g>
+ <g id="b2"><g fill="none" stroke="#e8dabc" stroke-width="5"><ellipse cx="760" cy="170" rx="150" ry="95"/><circle cx="710" cy="290" r="18"/><circle cx="690" cy="330" r="10"/></g>
+  <g fill="#bcd7e3" fill-opacity=".25" stroke="#bcd7e3" stroke-width="5"><rect x="690" y="130" width="60" height="60" rx="8" transform="rotate(-10 720 160)"/><rect x="770" y="150" width="54" height="54" rx="8" transform="rotate(12 797 177)"/></g></g>
+ <g fill="#2a2116" stroke="#c99a3c" stroke-width="5"><path d="M340 560 L700 560 Q820 560 830 620 Q840 690 740 700 L340 700 Z"/><rect x="340" y="700" width="420" height="22"/></g>
+ <rect x="350" y="704" width="400" height="14" fill="#e8dabc"/>
+ <g stroke="#c99a3c" stroke-width="8"><line x1="370" y1="722" x2="370" y2="820"/><line x1="740" y1="722" x2="740" y2="820"/></g>
+ <g id="p1" fill="#c99a3c"><circle cx="250" cy="520" r="46"/><path d="M180 760 Q180 590 250 585 Q320 590 320 760 Z"/></g>
+ <g id="p2" fill="#e8dabc"><circle cx="900" cy="500" r="46"/><path d="M830 760 Q830 570 900 565 Q970 570 970 760 Z"/></g>
+ <g transform="translate(560,470)"><g id="fan" fill="#e8dabc" fill-opacity=".85"><ellipse rx="22" ry="60" cy="-55"/><ellipse rx="22" ry="60" cy="-55" transform="rotate(120)"/><ellipse rx="22" ry="60" cy="-55" transform="rotate(240)"/></g><circle r="16" fill="#c99a3c"/></g>
+ <text class="T" x="540" y="890" text-anchor="middle" font-size="62">MEL TORMÉ &amp; BOB WELLS</text>
+</g>
+
+<!-- S6 vinil -->
+<g id="s6">
+ <g transform="translate(540,400)"><g id="disc">
+  <circle r="300" fill="#0d0b09" stroke="#3a2f22" stroke-width="2"/>
+  <g fill="none" stroke="#2a241c" stroke-width="3"><circle r="270"/><circle r="240"/><circle r="210"/><circle r="180"/><circle r="150"/></g>
+  <path d="M-240 -150 A280 280 0 0 1 -20 -275" stroke="#c99a3c" stroke-opacity=".5" stroke-width="6" fill="none"/>
+  <circle r="115" fill="#c99a3c"/><circle r="12" fill="#070605"/>
+  <text y="-50" text-anchor="middle" font-family="Osw" font-size="22" fill="#1a140c" letter-spacing="2">NAT KING COLE</text>
+  <text y="-24" text-anchor="middle" font-family="Osw" font-size="22" fill="#1a140c" letter-spacing="2">TRIO</text>
+  <text y="58" text-anchor="middle" font-family="Play" font-size="54" fill="#1a140c">1946</text></g></g>
+ <text class="S" x="540" y="800" text-anchor="middle" font-size="64" style="fill:#e8dabc">The Christmas Song</text>
+ <text class="T" x="540" y="870" text-anchor="middle" font-size="36" style="fill:#c99a3c">E O RESTO É HISTÓRIA</text>
+</g>
+
+<!-- S7 neve na praia -->
+<g id="s7">
+ <circle cx="820" cy="180" r="70" fill="#e8dabc"/><circle cx="845" cy="165" r="62" fill="#1a140c" opacity=".0"/>
+ <rect x="0" y="600" width="1080" height="360" fill="#0f1a20"/>
+ <g stroke="#2a4652" stroke-width="3"><line x1="80" y1="640" x2="300" y2="640"/><line x1="500" y1="680" x2="760" y2="680"/><line x1="200" y1="720" x2="420" y2="720"/></g>
+ <path d="M0 760 Q540 700 1080 770 L1080 960 L0 960Z" fill="#c9b48a"/>
+ <g transform="translate(250,760)"><path d="M0 0 Q20 -200 70 -380" stroke="#5a3d24" stroke-width="22" fill="none"/>
+  <g fill="#2d4f37" transform="translate(70,-380)"><path d="M0 0 Q-120 -40 -200 40 Q-100 -10 0 0"/><path d="M0 0 Q120 -50 210 30 Q100 -10 0 0"/><path d="M0 0 Q-60 -110 -150 -120 Q-60 -60 0 0"/><path d="M0 0 Q70 -110 160 -110 Q60 -60 0 0"/></g></g>
+ <g id="snow"></g>
+ <text class="T" x="540" y="880" text-anchor="middle" font-size="84" style="fill:#1a140c">PENSA EM NEVE</text>
+</g>
+</svg></div>
+<script>
+const NS='http://www.w3.org/2000/svg';
+function mk(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);parent.appendChild(e);return e}
+// bulbs
+const bulbs=[];const wire=document.getElementById('wire');const L=wire.getTotalLength();
+const cols=['#c8553d','#c99a3c','#3f6b4a','#e8dabc'];
+for(let i=0;i<14;i++){const p=wire.getPointAtLength(L*(i+.5)/14);bulbs.push(mk('circle',{cx:p.x,cy:p.y+16,r:14,fill:cols[i%4]},document.getElementById('bulbs')))}
+for(const id of ['s2rays','s4rays']){const g=document.getElementById(id);const r0=id=='s2rays'?135:170,r1=id=='s2rays'?185:220;for(let i=0;i<8;i++){const a=i*Math.PI/4;mk('line',{x1:r0*Math.cos(a),y1:r0*Math.sin(a),x2:r1*Math.cos(a),y2:r1*Math.sin(a)},g)}}
+const notes=[];for(let i=0;i<4;i++)notes.push(mk('text',{'font-size':60,x:0,y:0},document.getElementById('notes')));notes.forEach(n=>n.textContent='♪');
+const sweat=[];for(let i=0;i<5;i++)sweat.push(mk('path',{d:'M0 0 q12 20 0 28 q-12 -8 0 -28z'},document.getElementById('sweat')));
+const flames=[];for(let i=0;i<5;i++)flames.push(mk('path',{fill:'url(#fire)'},document.getElementById('flames')));
+for(let i=0;i<7;i++)mk('ellipse',{cx:-80+i*27,cy:-14-(i%2)*8,rx:16,ry:12},document.getElementById('nuts'));
+const flakes=[];const rnd=(s=>()=>(s=(s*9301+49297)%233280)/233280)(7);
+for(let i=0;i<46;i++){const u=mk('use',{href:'#flk'},document.getElementById('snow'));flakes.push({u,x:rnd()*1080,sp:60+rnd()*80,ph:rnd()*960,sc:.15+rnd()*.25,sw:rnd()*6})}
+let SCENES=[];
+function ease(x){return x<0?0:x>1?1:x*x*(3-2*x)}
+window.setScenes=s=>SCENES=s;
+window.render=function(t){
+ const F=.45;
+ SCENES.forEach(([id,a,b])=>{const el=document.getElementById(id);let o=Math.min(ease((t-a)/F),ease((b-t)/F));if(a===0)o=ease((b-t)/F);el.setAttribute('opacity',o);el.style.display=o<=0?'none':'';
+  const lt=t-a, z=1+.03*Math.max(0,Math.min(1,lt/(b-a)));el.setAttribute('transform',`translate(540,480) scale(${z}) translate(-540,-480)`)});
+ // s1
+ bulbs.forEach((b,i)=>b.setAttribute('opacity',((Math.floor(t*3)+i)%3==0)?.35:1));
+ document.getElementById('needle').setAttribute('transform',`translate(${40*Math.sin(t*1.2)} 0)`);
+ document.getElementById('knob').setAttribute('transform',`rotate(${t*60} 100 40)`);
+ notes.forEach((n,i)=>{const p=((t*.6+i/4)%1);n.setAttribute('x',800+i*40+30*Math.sin(t*2+i));n.setAttribute('y',380-p*260);n.setAttribute('opacity',Math.sin(p*Math.PI))});
+ // s2
+ document.getElementById('s2rays').setAttribute('transform',`translate(830,230) rotate(${t*12})`);
+ sweat.forEach((d,i)=>{const p=((t*.8+i/5)%1);d.setAttribute('transform',`translate(${-120+i*60} ${-60+p*220})`);d.setAttribute('opacity',Math.sin(p*Math.PI))});
+ // s3
+ flames.forEach((f,i)=>{const x=400+i*70,h=120+40*Math.sin(t*7+i*1.7)+20*Math.sin(t*11+i);f.setAttribute('d',`M${x-40} 610 Q${x-30} ${610-h*.6} ${x} ${610-h} Q${x+30} ${610-h*.6} ${x+40} 610Z`)});
+ document.getElementById('nuts').setAttribute('transform',`translate(0 ${-3*Math.abs(Math.sin(t*6))})`);
+ // s4
+ document.getElementById('s4rays').setAttribute('transform',`translate(760,300) rotate(${t*12})`);
+ const sc4=SCENES.find(s=>s[0]=='s4');if(sc4){const p=ease((t-sc4[1])/2.5);const top=600-p*300;const m=document.getElementById('merc');m.setAttribute('y',top);m.setAttribute('height',600-top)}
+ // s5
+ document.getElementById('fan').setAttribute('transform',`rotate(${t*400})`);
+ const sc5=SCENES.find(s=>s[0]=='s5');if(sc5){const lt=t-sc5[1];document.getElementById('b1').setAttribute('opacity',ease((lt-.8)/.6));document.getElementById('b2').setAttribute('opacity',ease((lt-1.8)/.6))}
+ document.getElementById('p1').setAttribute('transform',`translate(0 ${4*Math.sin(t*3)})`);document.getElementById('p2').setAttribute('transform',`translate(0 ${4*Math.sin(t*3+1.5)})`);
+ // s6
+ document.getElementById('disc').setAttribute('transform',`rotate(${t*200})`);
+ // s7
+ flakes.forEach(f=>{const y=((f.ph+t*f.sp)%1000)-40;f.u.setAttribute('transform',`translate(${f.x+20*Math.sin(t+f.sw)} ${y}) scale(${f.sc})`)});
+};
+</script></body></html>
