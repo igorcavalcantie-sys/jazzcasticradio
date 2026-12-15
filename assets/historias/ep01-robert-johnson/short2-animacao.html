@@ -1,0 +1,160 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Osw;src:url(../fonts/oswald-600.woff)}
+@font-face{font-family:OswL;src:url(../fonts/oswald-400.woff)}
+@font-face{font-family:Play;src:url(../fonts/playfair-700.woff)}
+@font-face{font-family:PlayI;src:url(../fonts/playfair-400i.woff)}
+html,body{margin:0;background:#070605}
+#st{width:1080px;height:1920px;position:relative;overflow:hidden;background:#070605}
+svg{position:absolute;inset:0}
+#cap{position:absolute;left:60px;right:60px;top:1470px;text-align:center;font-family:Osw;font-size:62px;line-height:1.15;color:#f3e6c6;text-shadow:0 4px 0 #000,0 0 18px #000;letter-spacing:1px}
+#cap b{color:#e2b45a;font-weight:normal}
+</style></head><body><div id="st"><svg viewBox="0 0 1080 1920">
+<defs>
+<radialGradient id="sky" cx="65%" cy="28%" r="85%"><stop offset="0" stop-color="#3d2c17"/><stop offset=".5" stop-color="#17110b"/><stop offset="1" stop-color="#060504"/></radialGradient>
+<radialGradient id="skyb" cx="70%" cy="22%" r="85%"><stop offset="0" stop-color="#2a2a30"/><stop offset=".5" stop-color="#121216"/><stop offset="1" stop-color="#050506"/></radialGradient>
+<radialGradient id="moon"><stop offset="0" stop-color="#f6e4b4"/><stop offset=".62" stop-color="#e2bf74"/><stop offset="1" stop-color="#c99a3c" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#c99a3c" stop-opacity=".4"/><stop offset="1" stop-color="#c99a3c" stop-opacity="0"/></radialGradient>
+<radialGradient id="spot" cx="50%" cy="0%" r="100%"><stop offset="0" stop-color="#f3d58e" stop-opacity=".55"/><stop offset="1" stop-color="#f3d58e" stop-opacity="0"/></radialGradient>
+<linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2014"/><stop offset="1" stop-color="#5e4728"/></linearGradient>
+<linearGradient id="fog" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a9aa8" stop-opacity="0"/><stop offset=".5" stop-color="#9a9aa8" stop-opacity=".18"/><stop offset="1" stop-color="#9a9aa8" stop-opacity="0"/></linearGradient>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence id="turb" type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="1"/><feColorMatrix values="0 0 0 0 .55  0 0 0 0 .45  0 0 0 0 .3  0 0 0 .13 0"/></filter>
+<radialGradient id="vig" cx="50%" cy="45%" r="75%"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".9"/></radialGradient>
+<g id="man"><!-- silhouette, origin at feet center -->
+ <path d="M-45 -350 L45 -350 L40 -365 L22 -368 L18 -400 C10 -408 -10 -408 -18 -400 L-22 -368 L-40 -365Z"/>
+ <path d="M-15 -350 C-21 -335 -19 -318 -11 -310 L11 -310 C19 -318 21 -335 15 -350Z"/>
+ <path d="M-50 -305 C-30 -315 30 -315 50 -305 L62 -160 L44 -155 L42 0 L12 3 L8 -140 L-8 -140 L-12 3 L-42 0 L-44 -155 L-62 -160Z"/>
+</g>
+<g id="guitarBack"><path d="M30 -325 L95 -375 L102 -368 L45 -310Z"/><ellipse cx="35" cy="-240" rx="52" ry="68" transform="rotate(-38 35 -240)"/></g>
+<g id="tomb"><path d="M-55 0 L-55 -120 Q-55 -175 0 -175 Q55 -175 55 -120 L55 0Z"/></g>
+</defs>
+<rect width="1080" height="1920" fill="#070605"/>
+
+<!-- FACE bg -->
+<g id="face">
+ <rect width="1080" height="1920" fill="#0b0907"/>
+ <circle cx="540" cy="810" r="640" fill="url(#glow)" opacity=".5"/>
+ <rect x="80" y="352" width="920" height="920" fill="none" stroke="#c99a3c" stroke-width="6"/>
+ <rect x="62" y="334" width="956" height="956" fill="none" stroke="#c99a3c" stroke-width="2" opacity=".6"/>
+ <text x="540" y="1340" text-anchor="middle" font-family="OswL" font-size="30" letter-spacing="10" fill="#c99a3c">● NO AR · JAZZCASTIC FM 88.2</text>
+</g>
+
+<!-- CROSSROADS -->
+<g id="cross">
+ <rect width="1080" height="1920" fill="url(#sky)"/>
+ <circle cx="760" cy="520" r="300" fill="url(#glow)"/>
+ <circle cx="760" cy="520" r="110" fill="url(#moon)"/>
+ <g id="stars"></g>
+ <path d="M0 1130 Q270 1110 540 1122 T1080 1118 L1080 1920 L0 1920Z" fill="#0d0a06"/>
+ <path d="M478 1122 L602 1122 L1080 1920 L0 1920Z" fill="url(#road)" opacity=".85"/>
+ <path d="M0 1330 L1080 1270 L1080 1350 L0 1420Z" fill="url(#road)" opacity=".7"/>
+ <g fill="#050403">
+  <rect x="210" y="980" width="14" height="380"/>
+  <path d="M100 1025 L340 1008 L354 1028 L340 1048 L100 1058Z"/>
+  <path d="M224 1085 L64 1108 L50 1126 L66 1144 L224 1130Z"/>
+  <path d="M900 1330 C895 1200 905 1140 890 1080 C880 1030 850 1000 815 985 L822 977 C860 993 888 1022 900 1055 C905 1000 925 960 962 932 L968 940 C936 970 918 1012 915 1065 C920 1140 920 1230 925 1330Z"/>
+  <use href="#man" x="0" y="0" transform="translate(540 1420) scale(1.15)"/>
+  <use href="#guitarBack" transform="translate(540 1420) scale(1.15)"/>
+ </g>
+ <g id="devil" fill="#000">
+  <g transform="translate(760 1400) scale(1.55)">
+   <path d="M-60 -352 L60 -352 L52 -370 L28 -374 L24 -412 C14 -422 -14 -422 -24 -412 L-28 -374 L-52 -370Z"/>
+   <path d="M-18 -352 C-24 -334 -22 -314 -12 -306 L12 -306 C22 -314 24 -334 18 -352Z"/>
+   <path d="M-58 -300 C-35 -312 35 -312 58 -300 L80 0 L-80 0Z"/>
+  </g>
+  <circle id="eye1" cx="747" cy="882" r="5" fill="#ff5a2a"/><circle id="eye2" cx="773" cy="882" r="5" fill="#ff5a2a"/>
+ </g>
+ <text x="540" y="300" text-anchor="middle" font-family="OswL" font-size="34" letter-spacing="12" fill="#c99a3c">MISSISSIPPI · ANOS 1930</text>
+ <text x="540" y="390" text-anchor="middle" font-family="PlayI" font-size="80" fill="#f3dfae">A encruzilhada</text>
+</g>
+
+<!-- CARD -->
+<g id="card">
+ <rect width="1080" height="1920" fill="#0b0907"/>
+ <circle cx="540" cy="900" r="560" fill="url(#glow)" opacity=".6"/>
+ <text id="cl1" x="540" y="760" text-anchor="middle" font-family="PlayI" font-size="84" fill="#f3dfae">Essa história</text>
+ <text id="cl2" x="540" y="960" text-anchor="middle" font-family="Osw" font-size="190" fill="#e2b45a" letter-spacing="6">NÃO ERA</text>
+ <text id="cl3" x="540" y="1150" text-anchor="middle" font-family="Osw" font-size="190" fill="#e2b45a" letter-spacing="6">NEM DELE.</text>
+</g>
+
+<!-- TOMMY vs ROBERT -->
+<g id="tommy">
+ <rect width="1080" height="1920" fill="#0a0806"/>
+ <path d="M150 300 L390 300 L520 1330 L20 1330Z" fill="url(#spot)" id="spotL"/>
+ <path d="M690 300 L930 300 L1060 1330 L560 1330Z" fill="url(#spot)" id="spotR"/>
+ <ellipse cx="270" cy="1330" rx="200" ry="34" fill="#f3d58e" opacity=".12"/>
+ <ellipse cx="810" cy="1330" rx="200" ry="34" fill="#f3d58e" opacity=".12" id="poolR"/>
+ <g fill="#020202"><use href="#man" transform="translate(270 1330) scale(1.3)"/><use href="#guitarBack" transform="translate(270 1330) scale(-1.3 1.3)"/></g>
+ <g fill="#020202" id="robR"><use href="#man" transform="translate(810 1330) scale(1.3)"/><use href="#guitarBack" transform="translate(810 1330) scale(1.3)"/></g>
+ <text id="lt" x="270" y="1410" text-anchor="middle" font-family="Osw" font-size="50" fill="#f3dfae" letter-spacing="3">TOMMY JOHNSON</text>
+ <text id="lr" x="810" y="1410" text-anchor="middle" font-family="Osw" font-size="50" fill="#f3dfae" letter-spacing="3">ROBERT JOHNSON</text>
+ <text id="ms" x="540" y="240" text-anchor="middle" font-family="PlayI" font-size="58" fill="#c99a3c">mesmo sobrenome…</text>
+ <text id="np" x="540" y="320" text-anchor="middle" font-family="Osw" font-size="58" fill="#f3dfae" letter-spacing="4">NENHUM PARENTESCO</text>
+ <g id="tag"><rect x="-150" y="-50" width="300" height="100" rx="8" fill="#c99a3c"/><rect x="-140" y="-40" width="280" height="80" rx="5" fill="none" stroke="#0a0806" stroke-width="3"/><text x="0" y="17" text-anchor="middle" font-family="Osw" font-size="46" fill="#0a0806" letter-spacing="5">✕ A LENDA</text></g>
+</g>
+
+<!-- CEMETERY -->
+<g id="cem">
+ <rect width="1080" height="1920" fill="url(#skyb)"/>
+ <circle cx="800" cy="430" r="280" fill="url(#glow)" opacity=".7"/>
+ <circle cx="800" cy="430" r="95" fill="url(#moon)"/>
+ <path d="M0 1180 Q300 1150 560 1170 T1080 1160 L1080 1920 L0 1920Z" fill="#08080a"/>
+ <g id="fence" stroke="#050506" stroke-width="7"></g>
+ <g fill="#16161b" stroke="#2c2c34" stroke-width="3">
+  <use href="#tomb" transform="translate(140 1300) scale(.8)"/><use href="#tomb" transform="translate(940 1290) scale(.75)"/>
+  <use href="#tomb" transform="translate(330 1420) scale(1.05)"/><use href="#tomb" transform="translate(750 1430) scale(1.05)"/>
+  <path d="M520 1260 L560 1260 L560 1200 L590 1200 L590 1170 L560 1170 L560 1120 L520 1120 L520 1170 L490 1170 L490 1200 L520 1200Z"/>
+ </g>
+ <rect x="0" y="1300" width="1080" height="260" fill="url(#fog)" id="fog1"/>
+ <g id="duo" fill="#020203">
+  <g transform="translate(330 1250) scale(1.05)"><path d="M-45 -330 L45 -330 L40 -345 L22 -348 L18 -380 C10 -388 -10 -388 -18 -380 L-22 -348 L-40 -345Z"/><path d="M-15 -330 C-21 -315 -19 -298 -11 -290 L11 -290 C19 -298 21 -315 15 -330Z"/><path d="M-50 -285 C-30 -295 30 -295 50 -285 L58 -120 L95 -110 L100 10 L70 12 L62 -70 L-62 -70 L-70 12 L-100 10 L-95 -110 L-58 -120Z"/><ellipse cx="25" cy="-150" rx="70" ry="46" transform="rotate(-20 25 -150)"/><path d="M80 -175 L200 -235 L206 -224 L90 -160Z"/></g>
+  <g transform="translate(750 1258) scale(-1.05 1.05)"><path d="M-45 -330 L45 -330 L40 -345 L22 -348 L18 -380 C10 -388 -10 -388 -18 -380 L-22 -348 L-40 -345Z"/><path d="M-15 -330 C-21 -315 -19 -298 -11 -290 L11 -290 C19 -298 21 -315 15 -330Z"/><path d="M-50 -285 C-30 -295 30 -295 50 -285 L58 -120 L95 -110 L100 10 L70 12 L62 -70 L-62 -70 L-70 12 L-100 10 L-95 -110 L-58 -120Z"/><ellipse cx="25" cy="-150" rx="70" ry="46" transform="rotate(-20 25 -150)"/><path d="M80 -175 L200 -235 L206 -224 L90 -160Z"/></g>
+ </g>
+ <g id="notes"></g>
+ <g id="owl" transform="translate(940 1110)"><path d="M-30 0 Q-34 -60 -20 -70 L-24 -90 L-8 -76 L8 -76 L24 -90 L20 -70 Q34 -60 30 0Z" fill="#020203"/><circle id="oe1" cx="-10" cy="-58" r="7" fill="#e2b45a"/><circle id="oe2" cx="10" cy="-58" r="7" fill="#e2b45a"/></g>
+ <g id="peek"><path d="M70 1180 Q70 1060 110 1050 Q150 1060 150 1180Z" fill="#000"/><circle cx="96" cy="1095" r="6" fill="#ff5a2a"/><circle cx="124" cy="1095" r="6" fill="#ff5a2a"/></g>
+ <text id="ike" x="540" y="330" text-anchor="middle" font-family="Osw" font-size="72" fill="#f3dfae" letter-spacing="6">IKE ZIMMERMAN</text>
+ <text id="ike2" x="540" y="400" text-anchor="middle" font-family="PlayI" font-size="46" fill="#c99a3c">o professor</text>
+</g>
+
+<g id="hdr"><text x="540" y="140" text-anchor="middle" font-family="OswL" font-size="30" letter-spacing="9" fill="#c99a3c">JAZZCASTIC HISTÓRIAS · ROBERT JOHNSON</text></g>
+<rect width="1080" height="1920" filter="url(#grain)" pointer-events="none"/>
+<rect width="1080" height="1920" fill="url(#vig)"/>
+</svg><div id="cap"></div></div>
+<script>
+const NS='http://www.w3.org/2000/svg';const $=id=>document.getElementById(id);
+function mk(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+const rnd=(s=>()=>(s=(s*9301+49297)%233280)/233280)(7);
+const stars=[];for(let i=0;i<40;i++)stars.push(mk('circle',{cx:rnd()*1080,cy:rnd()*1000,r:1+rnd()*2,fill:'#f3e6c6'},$('stars')));
+for(let i=0;i<24;i++){const x=i*46;mk('line',{x1:x,y1:1200,x2:x,y2:1080+((i%2)?0:-15)},$('fence'))}mk('line',{x1:0,y1:1110,x2:1080,y2:1110},$('fence'));mk('line',{x1:0,y1:1180,x2:1080,y2:1180},$('fence'));
+const notes=[];for(let i=0;i<6;i++){const n=mk('text',{'font-size':64,fill:'#e2b45a','font-family':'serif'},$('notes'));n.textContent=i%2?'♫':'♪';notes.push(n)}
+let SC=[],CAPS=[];window.setScenes=(s,c)=>{SC=s;CAPS=c||[]};
+const ease=x=>x<0?0:x>1?1:x*x*(3-2*x);
+const ids=['face','cross','card','tommy','cem'];
+const first=id=>{const s=SC.find(z=>z[0]==id);return s?s[1]:0};
+window.render=function(t){
+ ids.forEach(id=>{let o=0,a0=0;SC.forEach(([sid,a,b])=>{if(sid!=id)return;const v=Math.min(a<=0?1:ease((t-a)/.4),ease((b-t)/.4)+(b>=66?1:0));if(v>o){o=v;a0=a}});
+  const el=$(id);el.setAttribute('opacity',Math.min(1,o));el.style.display=o<=0?'none':'';
+  if(id!='face'){const z=1+.04*Math.max(0,Math.min(1,(t-a0)/8));el.setAttribute('transform',`translate(540,960) scale(${z}) translate(-540,-960)`)}});
+ $('turb').setAttribute('seed',Math.floor(t*12)%50);
+ // cross
+ const tc=t-3.6;stars.forEach((s,i)=>s.setAttribute('opacity',.4+.6*Math.abs(Math.sin(t*1.5+i))));
+ const dv=ease((tc-2.6)/1.4);$('devil').setAttribute('opacity',dv);$('devil').setAttribute('transform',`translate(${(1-dv)*120} 0)`);
+ const eo=(tc>4.2)?(Math.floor(t*3)%5?1:0):0;$('eye1').setAttribute('opacity',eo);$('eye2').setAttribute('opacity',eo);
+ // card
+ const tk=t-12.9;[['cl1',.1],['cl2',.5],['cl3',1.2]].forEach(([id,d])=>{const p=ease((tk-d)/.35);const e=$(id);e.setAttribute('opacity',p);e.setAttribute('transform',`translate(540 ${id=='cl1'?760:id=='cl2'?960:1150}) scale(${1.4-.4*p}) translate(-540 ${-(id=='cl1'?760:id=='cl2'?960:1150)})`)});
+ // tommy (abs times)
+ $('lt').setAttribute('opacity',ease((t-19.6)/.4));$('ms').setAttribute('opacity',ease((t-21.0)/.4));$('np').setAttribute('opacity',ease((t-22.2)/.4));
+ const rv=ease((t-28.6)/.8);$('robR').setAttribute('opacity',.15+.85*rv);$('spotR').setAttribute('opacity',rv);$('poolR').setAttribute('opacity',.12*rv);$('lr').setAttribute('opacity',ease((t-29.6)/.4));
+ const tg=ease((t-24.0)/.5),mv=ease((t-29.9)/1.3);$('tag').setAttribute('opacity',tg);$('tag').setAttribute('transform',`translate(${270+540*mv} ${760-40*Math.sin(Math.PI*mv)+8*Math.sin(t*3)}) rotate(${-4+8*mv})`);
+ $('ms').setAttribute('opacity',ease((t-21.0)/.4)*(1-ease((t-28.3)/.4)));$('np').setAttribute('opacity',ease((t-22.2)/.4)*(1-ease((t-28.3)/.4)));
+ // cemetery
+ $('ike').setAttribute('opacity',ease((t-37.6)/.4)*(1-ease((t-46.0)/.5)));$('ike2').setAttribute('opacity',ease((t-38.6)/.4)*(1-ease((t-46.0)/.5)));
+ const du=ease((t-46.6)/.8);$('duo').setAttribute('opacity',t>53?1:du);
+ notes.forEach((n,i)=>{const p=((t*.45)+i/6)%1;n.setAttribute('x',(i%2?700:300)+40*Math.sin(t*2+i));n.setAttribute('y',900-p*380);n.setAttribute('opacity',(t>47||t>53?1:0)*Math.sin(p*Math.PI)*.9)});
+ $('fog1').setAttribute('transform',`translate(${40*Math.sin(t*.4)} 0)`);
+ const bl=(Math.floor(t*2)%7==0)?0:1;$('oe1').setAttribute('opacity',bl);$('oe2').setAttribute('opacity',bl);
+ const pk=ease((t-59.4)/.4)*(1-ease((t-61.0)/.3));$('peek').setAttribute('opacity',pk);$('peek').setAttribute('transform',`translate(0 ${(1-pk)*60})`);
+ // captions
+ const c=CAPS.find(z=>t>=z[0]&&t<z[1]+.15);const cap=$('cap');cap.innerHTML=c?c[2].replace(/(diabo|Tommy Johnson|Ike Zimmerman|cemitério|treino|Jazzcastic FM|não era nem dele|dono)/g,'<b>$1</b>'):'';
+};
+</script></body></html>
