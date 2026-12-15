@@ -69,7 +69,7 @@ Clipes de gameplay de GTA 6 (do Igor, sem música, só o carro rodando) + a voz 
 > Bateu? / Amassou? / Capotou **três vezes** e parou de rodas pra cima? //
 > Calma. / A **Funilaria Lataria Nova** resolve. / Pintura, / funilaria, / para-choque, / retrovisor… / e aquela porta que você jura que já estava assim. //
 > Funilaria Lataria Nova. / A gente conserta. / E **não julga**. //
-> Você está ouvindo a Jazzcastic FM 88.2.
+> E não se esqueça: / você está escutando a **Jazzcastic FM**.
 
 ### EN 1: Good evening, night drivers (≈40s)
 *Tom: late-night radio host, relaxado. Ritmo do inglês: acentue as palavras-chave e "engula" o resto.*
@@ -87,7 +87,7 @@ Clipes de gameplay de GTA 6 (do Igor, sem música, só o carro rodando) + a voz 
 > Long night? / Dusty car? / Mystery stains on the back seat / you'd **rather not** talk about? //
 > Bright Side Car Wash. / Wash, / wax, / and a full interior clean / in twenty minutes flat. / Open twenty-four hours, / because life doesn't stop at sundown. //
 > Bright Side Car Wash. / Shine on. //
-> You're listening to Jazzcastic FM 88.2.
+> And don't forget: / you're listening to **Jazzcastic FM**.
 
 ---
 
