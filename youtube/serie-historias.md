@@ -29,3 +29,6 @@
 
 Extras para o blues: B.B. King/Lucille (já existe em versão curta), Bessie Smith, Muddy Waters.
 *Cada roteiro passa por checagem de fatos antes da gravação.*
+
+## Visual (aprovado em 15/12)
+Quadro de estilo: `assets/historias/ep01-robert-johnson/estilo-encruzilhada.png`. Paleta dourado/preto, luz de lua quente, grão de filme, silhuetas sem rosto, títulos em Playfair itálico e legendas em Oswald espaçado.

@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Oswald;src:url(../../../../fonts/oswald-500.woff)}
+@font-face{font-family:Playfair;src:url(../../../../fonts/playfair-400i.woff)}
+body{margin:0;background:#000}
+</style></head><body>
+<svg id="s" width="1080" height="960" viewBox="0 0 1080 960">
+<defs>
+<radialGradient id="sky" cx="50%" cy="30%" r="80%"><stop offset="0" stop-color="#3a2a17"/><stop offset=".55" stop-color="#16110b"/><stop offset="1" stop-color="#070605"/></radialGradient>
+<radialGradient id="moon" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f3dfae"/><stop offset=".6" stop-color="#e2bf74"/><stop offset="1" stop-color="#c99a3c" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#c99a3c" stop-opacity=".35"/><stop offset="1" stop-color="#c99a3c" stop-opacity="0"/></radialGradient>
+<linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2014"/><stop offset="1" stop-color="#5a4426"/></linearGradient>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .4  0 0 0 0 .3  0 0 0 .12 0"/></filter>
+<radialGradient id="vig" cx="50%" cy="50%" r="70%"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+</defs>
+<rect width="1080" height="960" fill="url(#sky)"/>
+<circle cx="760" cy="230" r="260" fill="url(#glow)"/>
+<circle cx="760" cy="230" r="95" fill="url(#moon)"/>
+<!-- horizon fields -->
+<path d="M0 560 Q270 540 540 552 T1080 548 L1080 960 L0 960Z" fill="#0d0a06"/>
+<!-- roads crossing -->
+<path d="M470 552 L610 552 L1080 960 L0 960Z" fill="url(#road)" opacity=".85"/>
+<path d="M0 700 L1080 650 L1080 720 L0 790Z" fill="url(#road)" opacity=".7"/>
+<!-- signpost -->
+<g fill="#050403">
+<rect x="250" y="430" width="12" height="320"/>
+<path d="M150 470 L360 455 L372 472 L360 490 L150 500Z"/>
+<path d="M262 520 L120 540 L108 556 L122 572 L262 560Z"/>
+<!-- dead tree -->
+<path d="M880 760 C875 650 885 600 870 540 C860 500 830 470 800 455 L806 448 C840 462 868 490 880 520 C885 470 905 430 940 405 L946 412 C915 440 898 480 895 530 C900 600 900 680 905 760Z"/>
+<!-- figure: hat, coat, guitar on back -->
+<g transform="translate(540,620)">
+<ellipse cx="0" cy="210" rx="70" ry="10" fill="#000" opacity=".6"/>
+<path d="M-45 -150 L45 -150 L40 -165 L22 -168 L18 -200 C10 -208 -10 -208 -18 -200 L-22 -168 L-40 -165Z"/>
+<path d="M-14 -150 C-20 -135 -18 -118 -10 -110 L10 -110 C18 -118 20 -135 14 -150Z"/>
+<path d="M-48 -105 C-30 -115 30 -115 48 -105 L60 40 L42 45 L40 200 L12 205 L8 60 L-8 60 L-12 205 L-40 200 L-42 45 L-60 40Z"/>
+<path d="M30 -125 L95 -175 L102 -168 L45 -110Z"/>
+<ellipse cx="35" cy="-40" rx="52" ry="68" transform="rotate(-38 35 -40)" opacity=".95"/>
+</g>
+</g>
+<rect width="1080" height="960" filter="url(#grain)"/>
+<rect width="1080" height="960" fill="url(#vig)"/>
+<text x="540" y="860" text-anchor="middle" font-family="Oswald" font-size="30" letter-spacing="10" fill="#c99a3c">MISSISSIPPI · 1930</text>
+<text x="540" y="120" text-anchor="middle" font-family="Playfair" font-style="italic" font-size="64" fill="#f3dfae">A encruzilhada</text>
+</svg></body></html>
