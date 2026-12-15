@@ -1,0 +1,89 @@
+# Jazzcastic Histórias, Ep. 1: Robert Johnson, a encruzilhada
+*Duração estimada: 7–8 min · Tom: noturno, contador de histórias, com humor leve · Trilha: blues lento da Biblioteca do YouTube*
+*Cada bloco vira um Short. No Short, o bordão final é colado no fim do bloco.*
+
+---
+
+## Abertura (~40s)
+> Mississippi. / Anos 1930. //
+> Meia-noite. / Uma estrada de terra / cruzando com outra estrada de terra. //
+> Um rapaz chega com um violão nas costas. / Espera. //
+> E aí aparece um homem alto, / todo de preto. / Pega o violão, / afina, / toca uma música / e devolve. //
+> Daquele dia em diante, / o rapaz toca como ninguém nunca tocou. / O preço? / A alma dele. //
+> Pelo menos… / é isso que a lenda diz. //
+> Eu sou Igor Cavalcanti, / isso é a Jazzcastic, / e hoje a gente vai conhecer o homem / por trás da lenda mais famosa do blues. //
+> **Robert Johnson.**
+
+---
+
+## Bloco 1: O garoto que tocava mal (~70s) · SHORT 1
+> Antes de virar lenda, / Robert Johnson era só um garoto chato. //
+> Isso mesmo. / Chato. //
+> Ele nasceu em 1911, / no Mississippi. / E na juventude, / vivia atrás de dois bluesmen famosos da região: / **Son House** e **Willie Brown**. //
+> Ele ia nos bailes, / esperava os caras darem um intervalo, / pegava o violão / e começava a tocar. //
+> E tocava mal. / Muito mal. / O povo reclamava. / O Son House ficava irritado. //
+> Até que um dia, / o Robert Johnson sumiu. //
+> E quando voltou, / um tempo depois, / ele pegou o violão de novo… / e todo mundo ficou em silêncio. //
+> Ninguém entendia. / Como é que alguém aprende tanto / em tão pouco tempo? //
+> E foi aí / que a lenda começou.
+
+## Bloco 2: A encruzilhada (~80s) · SHORT 2
+> A lenda diz que o Robert Johnson foi até uma encruzilhada, / à meia-noite, / e fez um pacto com o diabo. //
+> Agora, / a parte que quase ninguém conta. //
+> Essa história / **não era nem dele**. //
+> Ela era contada sobre **outro** músico, / o Tommy Johnson. / Mesmo sobrenome, / nenhum parentesco. / O irmão do Tommy contava que ele tinha aprendido a tocar / numa encruzilhada. / E com o tempo, / a lenda mudou de dono. //
+> E o que aconteceu de verdade? //
+> Pesquisadores encontraram um professor: / um violonista chamado **Ike Zimmerman**. / E, segundo relatos da família dele, / os dois ensaiavam à noite… / **num cemitério**. / Sentados em cima dos túmulos. //
+> Ou seja: / não teve diabo. / Teve muito treino. //
+> Mas convenhamos… / treinar blues à meia-noite num cemitério / não ajudou muito a desmentir a lenda.
+
+## Bloco 3: 29 músicas (~75s) · SHORT 3
+> Sabe quantas músicas o Robert Johnson gravou na vida inteira? //
+> **Vinte e nove.** //
+> Tudo em duas sessões. / A primeira em San Antonio, no Texas, / em novembro de 1936. / A segunda em Dallas, / em junho de 1937. //
+> E tem uma história curiosa dessas gravações. / Conta-se que ele tocou **de costas** pros produtores, / virado pra parede. //
+> Uns dizem que era timidez. / Outros dizem que ele não queria que ninguém copiasse o que as mãos dele faziam. / E tem quem diga que era técnica: / o som batendo na parede / deixava o violão mais encorpado. //
+> Ninguém sabe qual é a verdade. / Mas olha só: / com vinte e nove músicas, / esse homem mudou a história. //
+> Tem artista com vinte discos / que não conseguiu isso.
+
+## Bloco 4: Três túmulos (~80s) · SHORT 4
+> Agosto de 1938. / Robert Johnson morre / perto de Greenwood, no Mississippi. / Com **vinte e sete anos**. //
+> Do quê? / Até hoje, / ninguém sabe ao certo. //
+> A versão mais famosa diz que ele foi envenenado / num baile, / com uma garrafa de uísque, / por um marido ciumento. / Outras versões falam em doença. //
+> E o mistério não para na morte. //
+> Hoje existem **três** túmulos / com o nome do Robert Johnson, / em três igrejas diferentes do Mississippi. / E cada um diz que o verdadeiro é o dele. //
+> E tem mais: / do homem mais lendário do blues, / existem só **duas** fotos confirmadas. //
+> Vinte e nove músicas. / Duas fotos. / Três túmulos. / Nenhuma certeza. //
+> Se isso não é blues, / eu não sei o que é.
+
+## Bloco 5: O cara que tocava como dois (~80s) · SHORT 5
+> Dezembro de 1938. / Um produtor chamado **John Hammond** / organiza um concerto histórico no **Carnegie Hall**, em Nova York. / E ele queria o Robert Johnson no palco. //
+> Mandou procurar. / E descobriu que ele tinha morrido / poucos meses antes. //
+> Naquela noite, / o Robert Johnson esteve no Carnegie Hall do único jeito possível: / os discos dele tocaram / do palco. //
+> Vinte e poucos anos depois, / em 1961, / sai um disco com as gravações dele: / **King of the Delta Blues Singers**. / E esse disco cai nas mãos de uns garotos ingleses. //
+> O Keith Richards, / dos Rolling Stones, / ouviu pela primeira vez e perguntou: / "Quem é o **outro** cara tocando com ele?" //
+> Não tinha outro cara. / Era só ele. / Um homem, / um violão. //
+> O Eric Clapton chamou ele de / "o músico de blues mais importante que já existiu". / Os Stones gravaram ele. / O Cream gravou ele. //
+> O garoto chato que tocava mal / virou professor de uma geração inteira.
+
+---
+
+## Fechamento (~30s)
+> Robert Johnson nunca ficou famoso em vida. / Não ficou rico. / Não viu nada disso acontecer. //
+> Mas toda vez que alguém pega uma guitarra / e toca um blues, / um pedacinho daquela encruzilhada / continua lá. //
+> Com diabo ou sem diabo. //
+> Eu sou Igor Cavalcanti. / Obrigado por ficar até aqui. / No próximo episódio, / a gente vai pra Nova Orleans, / onde o jazz nasceu. //
+> E não se esqueça: / você está escutando a **Jazzcastic FM**.
+
+---
+
+## Checagem de fatos
+- Nascimento em 1911 (Hazlehurst, Mississippi); morte em 16/08/1938, perto de Greenwood, aos 27 anos.
+- Convívio com Son House e Willie Brown; o sumiço e a volta tocando muito melhor foram contados pelo próprio Son House em entrevistas nos anos 1960.
+- A lenda da encruzilhada era associada a Tommy Johnson (relato do irmão, LeDell, documentado pelo pesquisador David Evans).
+- Ike Zimmerman e os ensaios no cemitério: relato da família, registrado em *Up Jumped the Devil* (Conforth & Wardlow, 2019). No roteiro, aparece como "segundo relatos".
+- 29 canções gravadas em San Antonio (novembro de 1936) e Dallas (junho de 1937).
+- "De costas para a parede": relato tradicional, com motivo incerto. O roteiro apresenta as versões.
+- Causa da morte incerta: envenenamento (versão mais conhecida) ou doença. São 3 marcos de túmulo (Morgan City, Quito e Greenwood) e 2 fotos autenticadas.
+- John Hammond, *From Spirituals to Swing*, Carnegie Hall, 23/12/1938: os discos de Johnson foram tocados do palco.
+- *King of the Delta Blues Singers* (Columbia, 1961). A frase de Keith Richards ("quem é o outro cara?") foi dita por ele em entrevistas e na autobiografia. A frase de Clapton está no texto dele para a caixa *The Complete Recordings* (1990). Covers: Rolling Stones ("Love in Vain") e Cream ("Crossroads").
