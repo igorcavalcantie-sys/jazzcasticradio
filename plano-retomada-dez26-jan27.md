@@ -139,3 +139,5 @@ Os horários são um ponto de partida. Depois da viagem, confira nos Insights qu
 | 24/12, 17h | Plantão de Natal (animação) | ✅ pronto para agendar |
 | 31/12, 11h | Virada do ano (**versão animação**, flauta Auld Lang Syne) | ✅ pronto para agendar |
 | 21/12, 19h | Entre faixas: Lucille (Lazy Boy Blues → Hurts So Good Blues) | ✅ pronto para agendar |
+| 27/12, 19h | Funilaria Lataria Nova (batidas GTA + Yankee Doodle, US Navy Band) | ✅ pronto para agendar |
+| 29/12, 19h | Bright Side Car Wash (perseguição noturna) | ⏳ falta a trilha |
