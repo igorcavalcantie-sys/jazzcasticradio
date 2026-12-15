@@ -111,7 +111,7 @@ Quinta (17/12) é pré-viagem: cachorros na creche, mala, câmera de segurança.
 |---|---|---|
 | **Seg 14/12, 19h** | **EN 1: Good evening, night drivers** (postado antes da viagem; foi o primeiro gravado) | mesmo vídeo |
 | Sex 18/12, 19h | PT 1: Boa noite, motorista | mesmo vídeo |
-| Seg 21/12, 19h | *(livre: usar a Funilaria ou o Car Wash, se gravados)* | |
+| Seg 21/12, 19h | Entre faixas: Lucille (blues, B.B. King) | mesmo vídeo |
 | Qui 24/12, 17h | PT 2: Plantão de Natal | mesmo vídeo |
 | Dom 27/12, 19h | PT 4: Funilaria Lataria Nova | mesmo vídeo |
 | Ter 29/12, 19h | EN 2: Bright Side Car Wash | mesmo vídeo |
@@ -138,3 +138,4 @@ Os horários são um ponto de partida. Depois da viagem, confira nos Insights qu
 | 18/12, 19h | Boa noite, motorista (carro, música Hot Heat) | ✅ pronto para agendar |
 | 24/12, 17h | Plantão de Natal (animação) | ✅ pronto para agendar |
 | 31/12, 11h | Virada do ano (**versão animação**, flauta Auld Lang Syne) | ✅ pronto para agendar |
+| 21/12, 19h | Entre faixas: Lucille (Lazy Boy Blues → Hurts So Good Blues) | ✅ pronto para agendar |
