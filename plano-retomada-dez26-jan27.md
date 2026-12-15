@@ -135,9 +135,9 @@ Os horários são um ponto de partida. Depois da viagem, confira nos Insights qu
 | Data | Vídeo | Status |
 |---|---|---|
 | 14/12 | Good evening, night drivers (EN) | ✅ postado |
-| 18/12, 19h | Boa noite, motorista (carro, música Hot Heat) | ✅ pronto para agendar |
-| 24/12, 17h | Plantão de Natal (animação) | ✅ pronto para agendar |
-| 31/12, 11h | Virada do ano (**versão animação**, flauta Auld Lang Syne) | ✅ pronto para agendar |
-| 21/12, 19h | Entre faixas: Lucille (Lazy Boy Blues → Hurts So Good Blues) | ✅ pronto para agendar |
-| 27/12, 19h | Funilaria Lataria Nova (batidas GTA + Yankee Doodle, US Navy Band) | ✅ pronto para agendar |
-| 29/12, 19h | Bright Side Car Wash (perseguição noturna + Aces High, Kevin MacLeod, CC BY 4.0: crédito obrigatório) | ✅ pronto para agendar |
+| 18/12, 19h | Boa noite, motorista (carro, música Hot Heat) | ✅ agendado |
+| 24/12, 17h | Plantão de Natal (animação) | ✅ agendado |
+| 31/12, 11h | Virada do ano (**versão animação**, flauta Auld Lang Syne) | ✅ agendado |
+| 21/12, 19h | Entre faixas: Lucille (Lazy Boy Blues → Hurts So Good Blues) | ✅ agendado |
+| 27/12, 19h | Funilaria Lataria Nova (batidas GTA + Yankee Doodle, US Navy Band) | ✅ agendado |
+| 29/12, 19h | Bright Side Car Wash (perseguição noturna + Aces High, Kevin MacLeod, CC BY 4.0: crédito obrigatório) | ✅ agendado |
