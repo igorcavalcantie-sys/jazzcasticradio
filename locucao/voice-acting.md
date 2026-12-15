@@ -1,0 +1,82 @@
+# Voice acting: dublagens sem dor de cabeça
+
+## Fontes seguras
+1. **Domínio público:** desenhos do Superman dos irmãos Fleischer (1941–42), filmes mudos dos anos 1920 (ex.: *Nosferatu*, 1922) e *Night of the Living Dead* (1968). Baixar do **Internet Archive** (archive.org), conferindo se a página traz a marca "Public Domain Mark".
+2. **Personagens originais da Jazzcastic:** crônicas do Igor animadas no estilo da rádio, com o Igor fazendo todas as vozes.
+3. **Banco de imagens** (Pexels/Pixabay) com falas novas e cômicas, sem falas ofensivas.
+
+**Regras:** o áudio original é removido por inteiro (voz nova + trilha da Biblioteca do YouTube + efeitos). Dublagens de outros dubladores (por exemplo, versões brasileiras antigas) nunca são usadas. No título do post, sem nome de marca: "Dublei um desenho de 1941". No texto, citar "animação Fleischer Studios, 1941, domínio público".
+
+---
+
+## Projeto 1: desenho do Superman, "O Cientista Louco" (Fleischer, 1941)
+Fonte: archive.org/details/superman-1941_202406 (Public Domain Mark).
+Os 3 cortes têm vídeo de referência com o áudio original, para você ouvir o tempo de cada fala.
+
+### Corte A: O Narrador (1:00–2:16 do desenho · ~75s)
+**Personagem:** narrador épico dos anos 40. Voz grave, ritmo de cinejornal, cresce até o "Superman!".
+**Portfólio:** narração e trailer. Dá para gravar em **PT e em EN** (o texto original em inglês é de 1941 e também é domínio público).
+
+**PT:**
+> Nas profundezas infinitas do universo, / existia um planeta chamado **Krypton**. / Um planeta que ardia / como uma estrela verde / no céu distante. //
+> Sua civilização era avançadíssima. / E deu origem a uma raça de super-homens, / com poderes físicos e mentais / no auge da perfeição humana. //
+> Mas um dia, / terremotos gigantes ameaçaram destruir Krypton / para sempre. //
+> Um dos maiores cientistas do planeta, / pressentindo o fim, / colocou o filho recém-nascido num pequeno foguete / e o lançou em direção à Terra… / no exato momento em que Krypton **explodiu**. //
+> O foguete cruzou o espaço estrelado / e pousou em segurança na Terra, / com sua carga preciosa: / o único sobrevivente de Krypton. //
+> Um motorista que passava / encontrou a criança, sem nenhum arranhão, / e a levou para um orfanato. //
+> Com os anos, / o menino cresceu / e descobriu ter poderes extraordinários. //
+> Mais rápido que uma bala! / Mais poderoso que uma locomotiva! / Capaz de saltar prédios altos / com um único pulo! //
+> O menino de Krypton / agora é o Homem de Aço: / **Superman!** //
+> E para usar seus poderes / na batalha sem fim pela verdade e pela justiça, / Superman assumiu a identidade de **Clark Kent**, / um repórter pacato / de um grande jornal da cidade.
+
+**EN (texto original de 1941):**
+> In the endless reaches of the universe, / there once existed a planet known as Krypton, / a planet that burned like a green star / in the distant heavens. //
+> Their civilization was far advanced / and had brought forth a race of supermen / whose mental and physical powers / were developed to the absolute peak of human perfection. //
+> But there came a day / when giant quakes threatened to destroy Krypton forever. //
+> One of the planet's leading scientists, / sensing the approach of doom, / placed his infant son in a small rocket ship / and sent it hurtling in the direction of the Earth, / just as Krypton **exploded**. //
+> The rocket ship sped through star-studded space, / landing safely on Earth / with its precious burden: / Krypton's sole survivor. //
+> A passing motorist found the uninjured child / and took it to an orphanage. //
+> As the years went by / and the child grew to maturity, / he found himself possessed of amazing physical powers. //
+> Faster than a speeding bullet! / More powerful than a locomotive! / Able to leap tall buildings / at a single bound! //
+> The infant of Krypton / is now the Man of Steel: / **Superman!** //
+> To best be in a position to use his amazing powers / in a never-ending battle for truth and justice, / Superman has assumed the disguise of **Clark Kent**, / mild-mannered reporter / for a great metropolitan newspaper.
+
+### Corte B: A Redação (2:15–3:18 · ~60s) · 4 personagens
+| Personagem | Voz |
+|---|---|
+| **CHEFE** (Perry White) | grave, rouca, apressada, jornalista à moda antiga |
+| **CLARK** | gentil, educado, meio tímido |
+| **VILÃO** (lendo o bilhete) | teatral, sinistro, com um prazer exagerado |
+| **LOIS** | firme e decidida. *Melhor chamar uma voz feminina. Se você fizer, nada de caricatura em falsete: faça uma voz mais leve e decidida* |
+
+> **CHEFE** *(pelo interfone)*: Kent, venha até aqui. //
+> **CHEFE**: Acabei de receber outro bilhete de ameaça. //
+> **CLARK**: Pois não, senhor White. //
+> **CHEFE**: Lois, outro bilhete do cientista maluco. / Escute só esse aviso. / Ele pretende atacar hoje à noite. //
+> **VILÃO** *(o bilhete)*: Cuidado, seus tolos! / Meu **Raio Eletrotanásico** ataca hoje, / à meia-noite. / A destruição total virá para aqueles que riram de mim / e ignoraram meus avisos. / Cuidado… / eu ataco à **meia-noite**! //
+> **CHEFE**: Esse maluco pode ser perigoso. / Kent, ajude a Lois a seguir essa pista. / Ela pode ter descoberto alguma coisa. //
+> **CLARK**: Sim, senhor. //
+> **LOIS**: Mas, chefe, / eu queria a chance de desvendar uma matéria sozinha. //
+> **CHEFE**: Bom… / tá bom. //
+> **LOIS**: Obrigada, chefe! //
+> **CLARK**: Mas, Lois… / Chefe, / o senhor não acha que é uma missão perigosa?
+
+### Corte C: O Vilão e o Plantão (5:20–6:31 · ~70s) · o melhor para o portfólio
+Tem vilão (personagem) **e** locutor de rádio dando notícia urgente (notícias), na mesma cena.
+
+> **VILÃO** *(5:22, para a Lois amarrada)*: Então você quer uma matéria? / Eu vou te dar uma matéria. / A maior história de **destruição** / que o mundo já viu! //
+> **VILÃO** *(5:59, depois do raio)*: Que tal essa matéria, / senhorita Lane? //
+> **LOCUTOR DE RÁDIO** *(6:08, plantão urgente, estilo anos 40)*: Cumprindo sua ameaça, / o cientista maluco, / cujos avisos mantinham a cidade aterrorizada, / iniciou sua onda de destruição / ao soar da meia-noite. / O impacto mortal do seu raio misterioso / destruiu a famosa Ponte da Torre, / lançando carros e pedestres no rio. / A polícia pede que todos / permaneçam em suas casas. //
+> **CLARK** *(6:28)*: Isso parece um trabalho / para o **Superman**.
+
+### Como gravar
+- Assista ao vídeo de referência 2 ou 3 vezes antes, só ouvindo o tempo.
+- Grave **cada personagem num take separado** e diga o nome antes ("Chefe, take 1…"). Eu encaixo cada fala na boca do personagem.
+- Não precisa ser perfeito na sincronia labial: em desenho de 1941 a boca é bem livre, e eu ajusto o tempo na edição.
+
+---
+
+## Próximos da fila
+- **Nosferatu (1922):** a chegada ao castelo e o encontro com o Conde. Filme mudo, então a voz é 100% sua (Conde Orlok sussurrado + narrador).
+- **Night of the Living Dead (1968):** a cena de abertura no cemitério ("They're coming to get you, Barbara!"). Serve para terror e suspense, em PT e EN.
+- **Crônicas do Igor animadas:** é só mandar uma crônica que eu proponho os personagens e o visual.
