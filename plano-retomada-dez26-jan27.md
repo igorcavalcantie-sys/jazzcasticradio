@@ -59,7 +59,8 @@ Clipes de gameplay de GTA 6 (do Igor, sem música, só o carro rodando) + a voz 
 > A letra vem de uma velha canção escocesa, / registrada pelo poeta Robert Burns / em 1788. //
 > Mas quem transformou essa música em ritual de Ano-Novo / foi o **rádio**. / A orquestra de Guy Lombardo tocava a canção à meia-noite, / ao vivo, / desde o fim dos anos 1920. //
 > Ou seja: / durante décadas, / milhões de pessoas viraram o ano / guiadas por uma orquestra / e uma transmissão de rádio. / Eu gosto disso. //
-> Aqui a gente não tem orquestra. / Mas tem estrada, / tem música / e tem você. // Feliz Ano-Novo. / Jazzcastic FM 88.2.
+> Aqui a gente não tem orquestra. / Mas tem estrada, / tem música / e tem você. // Feliz Ano-Novo. //
+> E não se esqueça: / você está escutando a **Jazzcastic FM**.
 
 ### PT 4: Intervalo comercial (≈35s), peça de portfólio
 *Tom: spot de varejo com humor (energia 4). Cliente fictício.*
