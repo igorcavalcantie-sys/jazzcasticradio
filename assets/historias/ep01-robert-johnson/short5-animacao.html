@@ -1,0 +1,175 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Osw;src:url(../fonts/oswald-600.woff)}
+@font-face{font-family:OswL;src:url(../fonts/oswald-400.woff)}
+@font-face{font-family:Play;src:url(../fonts/playfair-700.woff)}
+@font-face{font-family:PlayI;src:url(../fonts/playfair-400i.woff)}
+html,body{margin:0;background:#070605}
+#st{width:1080px;height:1920px;position:relative;overflow:hidden;background:#070605}
+svg{position:absolute;inset:0}
+#cap{position:absolute;left:60px;right:60px;top:1470px;text-align:center;font-family:Osw;font-size:62px;line-height:1.15;color:#f3e6c6;text-shadow:0 4px 0 #000,0 0 18px #000;letter-spacing:1px}
+#cap b{color:#e2b45a;font-weight:normal}
+</style></head><body><div id="st"><svg viewBox="0 0 1080 1920">
+<defs>
+<radialGradient id="sky" cx="65%" cy="28%" r="85%"><stop offset="0" stop-color="#3d2c17"/><stop offset=".5" stop-color="#17110b"/><stop offset="1" stop-color="#060504"/></radialGradient>
+<radialGradient id="skyb" cx="70%" cy="22%" r="85%"><stop offset="0" stop-color="#2a2a30"/><stop offset=".5" stop-color="#121216"/><stop offset="1" stop-color="#050506"/></radialGradient>
+<radialGradient id="moon"><stop offset="0" stop-color="#f6e4b4"/><stop offset=".62" stop-color="#e2bf74"/><stop offset="1" stop-color="#c99a3c" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#c99a3c" stop-opacity=".4"/><stop offset="1" stop-color="#c99a3c" stop-opacity="0"/></radialGradient>
+<radialGradient id="spot" cx="50%" cy="0%" r="100%"><stop offset="0" stop-color="#f3d58e" stop-opacity=".55"/><stop offset="1" stop-color="#f3d58e" stop-opacity="0"/></radialGradient>
+<linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2014"/><stop offset="1" stop-color="#5e4728"/></linearGradient>
+<linearGradient id="fog" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a9aa8" stop-opacity="0"/><stop offset=".5" stop-color="#9a9aa8" stop-opacity=".18"/><stop offset="1" stop-color="#9a9aa8" stop-opacity="0"/></linearGradient>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence id="turb" type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="1"/><feColorMatrix values="0 0 0 0 .55  0 0 0 0 .45  0 0 0 0 .3  0 0 0 .13 0"/></filter>
+<radialGradient id="vig" cx="50%" cy="45%" r="75%"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".9"/></radialGradient>
+<g id="man"><!-- silhouette, origin at feet center -->
+ <path d="M-45 -350 L45 -350 L40 -365 L22 -368 L18 -400 C10 -408 -10 -408 -18 -400 L-22 -368 L-40 -365Z"/>
+ <path d="M-15 -350 C-21 -335 -19 -318 -11 -310 L11 -310 C19 -318 21 -335 15 -350Z"/>
+ <path d="M-50 -305 C-30 -315 30 -315 50 -305 L62 -160 L44 -155 L42 0 L12 3 L8 -140 L-8 -140 L-12 3 L-42 0 L-44 -155 L-62 -160Z"/>
+</g>
+<g id="guitarBack"><path d="M30 -325 L95 -375 L102 -368 L45 -310Z"/><ellipse cx="35" cy="-240" rx="52" ry="68" transform="rotate(-38 35 -240)"/></g>
+<g id="tomb"><path d="M-55 0 L-55 -120 Q-55 -175 0 -175 Q55 -175 55 -120 L55 0Z"/></g>
+</defs>
+<rect width="1080" height="1920" fill="#070605"/>
+
+<!-- FACE bg -->
+<g id="face">
+ <rect width="1080" height="1920" fill="#0b0907"/>
+ <circle cx="540" cy="810" r="640" fill="url(#glow)" opacity=".5"/>
+ <rect x="80" y="352" width="920" height="920" fill="none" stroke="#c99a3c" stroke-width="6"/>
+ <rect x="62" y="334" width="956" height="956" fill="none" stroke="#c99a3c" stroke-width="2" opacity=".6"/>
+ <text x="540" y="1340" text-anchor="middle" font-family="OswL" font-size="30" letter-spacing="10" fill="#c99a3c">● NO AR · JAZZCASTIC FM 88.2</text>
+</g>
+
+<!-- CROSSROADS -->
+<g id="cross">
+ <rect width="1080" height="1920" fill="url(#sky)"/>
+ <circle cx="760" cy="520" r="300" fill="url(#glow)"/>
+ <circle cx="760" cy="520" r="110" fill="url(#moon)"/>
+ <g id="stars"></g>
+ <path d="M0 1130 Q270 1110 540 1122 T1080 1118 L1080 1920 L0 1920Z" fill="#0d0a06"/>
+ <path d="M478 1122 L602 1122 L1080 1920 L0 1920Z" fill="url(#road)" opacity=".85"/>
+ <path d="M0 1330 L1080 1270 L1080 1350 L0 1420Z" fill="url(#road)" opacity=".7"/>
+ <g fill="#050403">
+  <rect x="210" y="980" width="14" height="380"/>
+  <path d="M100 1025 L340 1008 L354 1028 L340 1048 L100 1058Z"/>
+  <path d="M224 1085 L64 1108 L50 1126 L66 1144 L224 1130Z"/>
+  <path d="M900 1330 C895 1200 905 1140 890 1080 C880 1030 850 1000 815 985 L822 977 C860 993 888 1022 900 1055 C905 1000 925 960 962 932 L968 940 C936 970 918 1012 915 1065 C920 1140 920 1230 925 1330Z"/>
+  <use href="#man" x="0" y="0" transform="translate(540 1420) scale(1.15)"/>
+  <use href="#guitarBack" transform="translate(540 1420) scale(1.15)"/>
+ </g>
+ <g id="devil" fill="#000">
+  <g transform="translate(760 1400) scale(1.55)">
+   <path d="M-60 -352 L60 -352 L52 -370 L28 -374 L24 -412 C14 -422 -14 -422 -24 -412 L-28 -374 L-52 -370Z"/>
+   <path d="M-18 -352 C-24 -334 -22 -314 -12 -306 L12 -306 C22 -314 24 -334 18 -352Z"/>
+   <path d="M-58 -300 C-35 -312 35 -312 58 -300 L80 0 L-80 0Z"/>
+  </g>
+  <circle id="eye1" cx="747" cy="882" r="5" fill="#ff5a2a"/><circle id="eye2" cx="773" cy="882" r="5" fill="#ff5a2a"/>
+ </g>
+ <text x="540" y="300" text-anchor="middle" font-family="OswL" font-size="34" letter-spacing="12" fill="#c99a3c">MISSISSIPPI · ANOS 1930</text>
+ <text x="540" y="390" text-anchor="middle" font-family="PlayI" font-size="80" fill="#f3dfae">A encruzilhada</text>
+</g>
+
+<g id="carnegie">
+ <rect width="1080" height="1920" fill="url(#skyb)"/>
+ <rect x="90" y="520" width="900" height="900" fill="#2a1f14"/>
+ <g fill="#3a2b1a"><rect x="90" y="520" width="900" height="40"/></g>
+ <g id="cwin"></g>
+ <rect x="140" y="1080" width="800" height="120" fill="#120d08" stroke="#c99a3c" stroke-width="4"/>
+ <text x="540" y="1162" text-anchor="middle" font-family="Osw" font-size="78" fill="#f3d27a" letter-spacing="10">CARNEGIE HALL</text>
+ <g id="bulbs"></g>
+ <g id="poster" transform="translate(540 760)"><rect x="-260" y="-190" width="520" height="380" fill="#e8dabc"/><text y="-110" text-anchor="middle" font-family="PlayI" font-size="40" fill="#5a3a1a">23 de dezembro de 1938</text><text y="-40" text-anchor="middle" font-family="Osw" font-size="50" fill="#1a140c" letter-spacing="3">FROM SPIRITUALS</text><text y="18" text-anchor="middle" font-family="Osw" font-size="50" fill="#1a140c" letter-spacing="3">TO SWING</text><text id="rjn" y="110" text-anchor="middle" font-family="Osw" font-size="50" fill="#7a2a1a" letter-spacing="3">ROBERT JOHNSON</text><line id="rjx" x1="-190" y1="94" x2="190" y2="94" stroke="#7a2a1a" stroke-width="6"/></g>
+ <text id="jh" x="540" y="330" text-anchor="middle" font-family="Osw" font-size="72" fill="#f3dfae" letter-spacing="6">JOHN HAMMOND</text>
+ <text id="jh2" x="540" y="400" text-anchor="middle" font-family="PlayI" font-size="48" fill="#c99a3c">produtor · Nova York</text>
+</g>
+<g id="stage">
+ <rect width="1080" height="1920" fill="#120a0a"/>
+ <path d="M0 300 Q200 340 240 1200 L0 1200Z" fill="#5a1414"/><path d="M1080 300 Q880 340 840 1200 L1080 1200Z" fill="#5a1414"/>
+ <path d="M250 1300 L470 380 L610 380 L830 1300Z" fill="url(#spot)"/>
+ <rect x="0" y="1200" width="1080" height="60" fill="#2a1d10"/>
+ <g transform="translate(540 1200)"><rect x="-90" y="-160" width="180" height="160" fill="#1a120a" stroke="#c99a3c" stroke-width="3"/><ellipse cx="0" cy="-168" rx="80" ry="14" fill="#0a0a0a"/><path d="M20 -175 L120 -330 Q170 -400 230 -380 L240 -340 Q180 -330 140 -300 L35 -170Z" fill="#c99a3c"/></g>
+ <g id="snotes"></g>
+ <g id="aud" fill="#050403"></g>
+</g>
+<g id="lp">
+ <rect width="1080" height="1920" fill="#0b0907"/>
+ <text id="y61" x="540" y="440" text-anchor="middle" font-family="Osw" font-size="220" fill="#e2b45a" letter-spacing="8">1961</text>
+ <g id="rec" transform="translate(540 960)"><circle r="300" fill="#0a0a0a"/><g id="gr3"></g><circle r="100" fill="#c99a3c"/><circle r="9" fill="#0a0a0a"/></g>
+ <g id="sleeve" transform="translate(540 960)"><rect x="-330" y="-330" width="660" height="660" fill="#2a3a4a"/><rect x="-330" y="-330" width="660" height="660" fill="url(#glow)"/><rect x="-300" y="-300" width="600" height="600" fill="none" stroke="#e8dabc" stroke-width="3"/><text y="-120" text-anchor="middle" font-family="PlayI" font-size="54" fill="#e8dabc">Robert Johnson</text><text y="10" text-anchor="middle" font-family="Osw" font-size="58" fill="#f3d27a" letter-spacing="3">KING OF THE</text><text y="80" text-anchor="middle" font-family="Osw" font-size="58" fill="#f3d27a" letter-spacing="3">DELTA BLUES</text><text y="150" text-anchor="middle" font-family="Osw" font-size="58" fill="#f3d27a" letter-spacing="3">SINGERS</text></g>
+</g>
+<g id="uk">
+ <rect width="1080" height="1920" fill="url(#sky)"/>
+ <path d="M0 1200 L0 1050 L80 1050 L80 980 L160 980 L160 1080 L260 1080 L260 1000 L320 1000 L320 1100 L700 1100 L700 1020 L760 1020 L760 1100 L1080 1100 L1080 1200Z" fill="#050403"/>
+ <g fill="#050403"><rect x="470" y="700" width="90" height="420"/><path d="M460 700 L515 590 L570 700Z"/><circle cx="515" cy="770" r="32" fill="#e8c77a"/></g>
+ <rect x="0" y="1200" width="1080" height="720" fill="#050403"/>
+ <g id="fly" transform="translate(540 600)"><circle r="120" fill="#0a0a0a" stroke="#2a2218" stroke-width="3"/><circle r="40" fill="#c99a3c"/></g>
+ <text x="540" y="380" text-anchor="middle" font-family="PlayI" font-size="72" fill="#f3dfae">…uns garotos ingleses</text>
+</g>
+<g id="who">
+ <rect width="1080" height="1920" fill="#0b0806"/>
+ <path d="M140 1300 L380 380 L700 380 L940 1300Z" fill="url(#spot)"/>
+ <g fill="#020202"><g id="rj1"><use href="#man" transform="translate(420 1250) scale(1.15)"/><ellipse cx="460" cy="990" rx="52" ry="66" transform="rotate(-50 460 990)"/><path d="M476 968 L590 920 L593 930 L481 979Z"/></g>
+ <g id="rj2"><use href="#man" transform="translate(680 1250) scale(1.15)"/><ellipse cx="640" cy="990" rx="52" ry="66" transform="rotate(50 640 990)"/><path d="M624 968 L510 920 L507 930 L619 979Z"/></g></g>
+ <text id="kr" x="540" y="250" text-anchor="middle" font-family="Osw" font-size="56" fill="#c99a3c" letter-spacing="6">KEITH RICHARDS</text>
+ <text id="qq" x="540" y="380" text-anchor="middle" font-family="PlayI" font-size="74" fill="#f3dfae">“Quem é o outro cara?”</text>
+ <text id="se" x="540" y="380" text-anchor="middle" font-family="Osw" font-size="110" fill="#e2b45a" letter-spacing="8">SÓ ELE.</text>
+</g>
+<g id="quote">
+ <rect width="1080" height="1920" fill="#0b0907"/>
+ <circle cx="540" cy="900" r="600" fill="url(#glow)" opacity=".5"/>
+ <text x="150" y="640" font-family="Play" font-size="260" fill="#c99a3c" opacity=".6">“</text>
+ <text x="540" y="760" text-anchor="middle" font-family="PlayI" font-size="74" fill="#f3dfae">o músico de blues</text>
+ <text x="540" y="860" text-anchor="middle" font-family="PlayI" font-size="74" fill="#f3dfae">mais importante</text>
+ <text x="540" y="960" text-anchor="middle" font-family="PlayI" font-size="74" fill="#f3dfae">que já existiu.”</text>
+ <text id="ec" x="540" y="1110" text-anchor="middle" font-family="Osw" font-size="54" fill="#e2b45a" letter-spacing="8">— ERIC CLAPTON</text>
+</g>
+<g id="covers">
+ <rect width="1080" height="1920" fill="#0b0907"/>
+ <g id="c1" transform="translate(540 620)"><circle r="250" fill="#0a0a0a"/><g class="gg"></g><circle r="95" fill="#c8553d"/><text y="-8" text-anchor="middle" font-family="Osw" font-size="26" fill="#0a0a0a" letter-spacing="2">ROLLING STONES</text><text y="28" text-anchor="middle" font-family="PlayI" font-size="26" fill="#0a0a0a">Love in Vain</text></g>
+ <g id="c2" transform="translate(540 1180)"><circle r="250" fill="#0a0a0a"/><g class="gg"></g><circle r="95" fill="#3f6b8a"/><text y="-8" text-anchor="middle" font-family="Osw" font-size="30" fill="#0a0a0a" letter-spacing="3">CREAM</text><text y="28" text-anchor="middle" font-family="PlayI" font-size="26" fill="#0a0a0a">Crossroads</text></g>
+</g>
+<g id="hdr"><text x="540" y="140" text-anchor="middle" font-family="OswL" font-size="30" letter-spacing="9" fill="#c99a3c">JAZZCASTIC HISTÓRIAS · ROBERT JOHNSON</text></g>
+<rect width="1080" height="1920" filter="url(#grain)" pointer-events="none"/>
+<rect width="1080" height="1920" fill="url(#vig)"/>
+</svg><div id="cap"></div></div>
+<script>
+const NS='http://www.w3.org/2000/svg';const $=id=>document.getElementById(id);
+function mk(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+const rnd=(s=>()=>(s=(s*9301+49297)%233280)/233280)(7);
+const stars=[];for(let i=0;i<40;i++)stars.push(mk('circle',{cx:rnd()*1080,cy:rnd()*1000,r:1+rnd()*2,fill:'#f3e6c6'},$('stars')));
+let SC=[],CAPS=[],HI=/x^/;window.setScenes=(s,c)=>{SC=s;CAPS=c||[]};
+const ease=x=>x<0?0:x>1?1:x*x*(3-2*x);
+const fin=(id,a,b)=>ease((T-a)/.4)*(b===undefined?1:1-ease((T-b)/.4));
+let T=0;
+window.render=function(t){T=t;
+ const ids=[...new Set(SC.map(s=>s[0]))];
+ document.querySelectorAll('svg > g[id]').forEach(g=>{if(g.id!='hdr'&&!ids.includes(g.id))g.style.display='none'});
+ ids.forEach(id=>{let o=0,a0=0;SC.forEach(([sid,a,b])=>{if(sid!=id)return;const v=Math.min(a<=0?1:ease((t-a)/.4),b>=66?1:ease((b-t)/.4));if(v>o){o=v;a0=a}});
+  const el=$(id);el.setAttribute('opacity',Math.min(1,o));el.style.display=o<=0?'none':'';
+  if(id!='face'){const z=1+.04*Math.max(0,Math.min(1,(t-a0)/8));el.setAttribute('transform',`translate(540,960) scale(${z}) translate(-540,-960)`)}});
+ $('turb').setAttribute('seed',Math.floor(t*12)%50);
+ stars.forEach((s,i)=>s.setAttribute('opacity',.4+.6*Math.abs(Math.sin(t*1.5+i))));
+ if(window.anim)anim(t);
+ const c=CAPS.find(z=>t>=z[0]&&t<z[1]+.15);$('cap').innerHTML=c?c[2].replace(HI,'<b>$1</b>'):'';
+};
+HI=/(1938|John Hammond|Carnegie Hall|morrido|discos dele|1961|King of the Delta Blues Singers|Keith Richards|outro cara|só ele|Eric Clapton|Stones|Cream|professor)/g;
+for(let r=0;r<3;r++)for(let c=0;c<6;c++)mk('rect',{x:140+c*140,y:600+r*150,width:60,height:100,fill:'#f3d27a',opacity:.5},$('cwin'));
+const bulbs=[];for(let i=0;i<20;i++)bulbs.push(mk('circle',{cx:150+i*41,cy:1070,r:7,fill:'#f3d27a'},$('bulbs')));
+for(let i=0;i<9;i++){const x=60+i*120;mk('circle',{cx:x,cy:1520,r:44},$('aud'));mk('path',{d:`M${x-75} 1720 Q${x-75} 1580 ${x} 1575 Q${x+75} 1580 ${x+75} 1720Z`},$('aud'))}
+const sn=[];for(let i=0;i<6;i++){const n=mk('text',{'font-size':70,fill:'#e2b45a','font-family':'serif'},$('snotes'));n.textContent=i%2?'♫':'♪';sn.push(n)}
+for(let i=0;i<12;i++)mk('circle',{r:115+i*15,fill:'none',stroke:'#1c1c1c','stroke-width':2},$('gr3'));
+document.querySelectorAll('.gg').forEach(g=>{for(let i=0;i<9;i++)mk('circle',{r:105+i*15,fill:'none',stroke:'#1c1c1c','stroke-width':2},g)});
+window.anim=function(t){
+ bulbs.forEach((b,i)=>b.setAttribute('opacity',(Math.floor(t*4)+i)%3?1:.35));
+ $('jh').setAttribute('opacity',fin(0,3.0));$('jh2').setAttribute('opacity',fin(0,4.2));
+ $('poster').setAttribute('opacity',ease((t-6.0)/.5));$('rjn').setAttribute('opacity',fin(0,11.4));
+ const x=ease((t-15.5)/.6);$('rjx').setAttribute('x2',-190+380*x);$('rjx').setAttribute('opacity',x>0?1:0);
+ sn.forEach((n,i)=>{const p=((t*.45)+i/6)%1;n.setAttribute('x',380+i*60+30*Math.sin(t*2+i));n.setAttribute('y',820-p*400);n.setAttribute('opacity',ease((t-25.6)/.6)*Math.sin(p*Math.PI))});
+ $('y61').setAttribute('opacity',fin(0,30.4));$('rec').setAttribute('transform',`translate(${540+260*ease((t-33.0)/1.0)} 960) rotate(${t*70})`);
+ $('sleeve').setAttribute('opacity',ease((t-31.5)/.6));$('sleeve').setAttribute('transform',`translate(${540-140*ease((t-33.0)/1.0)} 960)`);
+ const fl=ease((t-38.3)/2.4);$('fly').setAttribute('transform',`translate(${-150+700*fl} ${560+250*fl}) rotate(${t*200}) scale(${1-.5*fl})`);
+ $('kr').setAttribute('opacity',fin(0,42.8));$('qq').setAttribute('opacity',fin(0,47.0,50.6));
+ $('rj1').setAttribute('opacity',1);$('rj2').setAttribute('opacity',ease((t-47.0)/.5)*(1-ease((t-50.8)/1.2)));
+ const sl=ease((t-50.8)/1.2);$('rj1').setAttribute('transform',`translate(${120*sl} 0)`);$('se').setAttribute('opacity',fin(0,52.6));
+ $('ec').setAttribute('opacity',fin(0,56.6));
+ $('c1').setAttribute('opacity',ease((t-61.6)/.4));$('c2').setAttribute('opacity',ease((t-63.5)/.4));
+ $('c1').setAttribute('transform',`translate(540 620) rotate(${t*60})`);$('c2').setAttribute('transform',`translate(540 1180) rotate(${t*60})`);
+};
+</script></body></html>

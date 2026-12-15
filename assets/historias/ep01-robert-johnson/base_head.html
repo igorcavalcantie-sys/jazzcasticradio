@@ -1,0 +1,69 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Osw;src:url(../fonts/oswald-600.woff)}
+@font-face{font-family:OswL;src:url(../fonts/oswald-400.woff)}
+@font-face{font-family:Play;src:url(../fonts/playfair-700.woff)}
+@font-face{font-family:PlayI;src:url(../fonts/playfair-400i.woff)}
+html,body{margin:0;background:#070605}
+#st{width:1080px;height:1920px;position:relative;overflow:hidden;background:#070605}
+svg{position:absolute;inset:0}
+#cap{position:absolute;left:60px;right:60px;top:1470px;text-align:center;font-family:Osw;font-size:62px;line-height:1.15;color:#f3e6c6;text-shadow:0 4px 0 #000,0 0 18px #000;letter-spacing:1px}
+#cap b{color:#e2b45a;font-weight:normal}
+</style></head><body><div id="st"><svg viewBox="0 0 1080 1920">
+<defs>
+<radialGradient id="sky" cx="65%" cy="28%" r="85%"><stop offset="0" stop-color="#3d2c17"/><stop offset=".5" stop-color="#17110b"/><stop offset="1" stop-color="#060504"/></radialGradient>
+<radialGradient id="skyb" cx="70%" cy="22%" r="85%"><stop offset="0" stop-color="#2a2a30"/><stop offset=".5" stop-color="#121216"/><stop offset="1" stop-color="#050506"/></radialGradient>
+<radialGradient id="moon"><stop offset="0" stop-color="#f6e4b4"/><stop offset=".62" stop-color="#e2bf74"/><stop offset="1" stop-color="#c99a3c" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#c99a3c" stop-opacity=".4"/><stop offset="1" stop-color="#c99a3c" stop-opacity="0"/></radialGradient>
+<radialGradient id="spot" cx="50%" cy="0%" r="100%"><stop offset="0" stop-color="#f3d58e" stop-opacity=".55"/><stop offset="1" stop-color="#f3d58e" stop-opacity="0"/></radialGradient>
+<linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2014"/><stop offset="1" stop-color="#5e4728"/></linearGradient>
+<linearGradient id="fog" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a9aa8" stop-opacity="0"/><stop offset=".5" stop-color="#9a9aa8" stop-opacity=".18"/><stop offset="1" stop-color="#9a9aa8" stop-opacity="0"/></linearGradient>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence id="turb" type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="1"/><feColorMatrix values="0 0 0 0 .55  0 0 0 0 .45  0 0 0 0 .3  0 0 0 .13 0"/></filter>
+<radialGradient id="vig" cx="50%" cy="45%" r="75%"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".9"/></radialGradient>
+<g id="man"><!-- silhouette, origin at feet center -->
+ <path d="M-45 -350 L45 -350 L40 -365 L22 -368 L18 -400 C10 -408 -10 -408 -18 -400 L-22 -368 L-40 -365Z"/>
+ <path d="M-15 -350 C-21 -335 -19 -318 -11 -310 L11 -310 C19 -318 21 -335 15 -350Z"/>
+ <path d="M-50 -305 C-30 -315 30 -315 50 -305 L62 -160 L44 -155 L42 0 L12 3 L8 -140 L-8 -140 L-12 3 L-42 0 L-44 -155 L-62 -160Z"/>
+</g>
+<g id="guitarBack"><path d="M30 -325 L95 -375 L102 -368 L45 -310Z"/><ellipse cx="35" cy="-240" rx="52" ry="68" transform="rotate(-38 35 -240)"/></g>
+<g id="tomb"><path d="M-55 0 L-55 -120 Q-55 -175 0 -175 Q55 -175 55 -120 L55 0Z"/></g>
+</defs>
+<rect width="1080" height="1920" fill="#070605"/>
+
+<!-- FACE bg -->
+<g id="face">
+ <rect width="1080" height="1920" fill="#0b0907"/>
+ <circle cx="540" cy="810" r="640" fill="url(#glow)" opacity=".5"/>
+ <rect x="80" y="352" width="920" height="920" fill="none" stroke="#c99a3c" stroke-width="6"/>
+ <rect x="62" y="334" width="956" height="956" fill="none" stroke="#c99a3c" stroke-width="2" opacity=".6"/>
+ <text x="540" y="1340" text-anchor="middle" font-family="OswL" font-size="30" letter-spacing="10" fill="#c99a3c">● NO AR · JAZZCASTIC FM 88.2</text>
+</g>
+
+<!-- CROSSROADS -->
+<g id="cross">
+ <rect width="1080" height="1920" fill="url(#sky)"/>
+ <circle cx="760" cy="520" r="300" fill="url(#glow)"/>
+ <circle cx="760" cy="520" r="110" fill="url(#moon)"/>
+ <g id="stars"></g>
+ <path d="M0 1130 Q270 1110 540 1122 T1080 1118 L1080 1920 L0 1920Z" fill="#0d0a06"/>
+ <path d="M478 1122 L602 1122 L1080 1920 L0 1920Z" fill="url(#road)" opacity=".85"/>
+ <path d="M0 1330 L1080 1270 L1080 1350 L0 1420Z" fill="url(#road)" opacity=".7"/>
+ <g fill="#050403">
+  <rect x="210" y="980" width="14" height="380"/>
+  <path d="M100 1025 L340 1008 L354 1028 L340 1048 L100 1058Z"/>
+  <path d="M224 1085 L64 1108 L50 1126 L66 1144 L224 1130Z"/>
+  <path d="M900 1330 C895 1200 905 1140 890 1080 C880 1030 850 1000 815 985 L822 977 C860 993 888 1022 900 1055 C905 1000 925 960 962 932 L968 940 C936 970 918 1012 915 1065 C920 1140 920 1230 925 1330Z"/>
+  <use href="#man" x="0" y="0" transform="translate(540 1420) scale(1.15)"/>
+  <use href="#guitarBack" transform="translate(540 1420) scale(1.15)"/>
+ </g>
+ <g id="devil" fill="#000">
+  <g transform="translate(760 1400) scale(1.55)">
+   <path d="M-60 -352 L60 -352 L52 -370 L28 -374 L24 -412 C14 -422 -14 -422 -24 -412 L-28 -374 L-52 -370Z"/>
+   <path d="M-18 -352 C-24 -334 -22 -314 -12 -306 L12 -306 C22 -314 24 -334 18 -352Z"/>
+   <path d="M-58 -300 C-35 -312 35 -312 58 -300 L80 0 L-80 0Z"/>
+  </g>
+  <circle id="eye1" cx="747" cy="882" r="5" fill="#ff5a2a"/><circle id="eye2" cx="773" cy="882" r="5" fill="#ff5a2a"/>
+ </g>
+ <text x="540" y="300" text-anchor="middle" font-family="OswL" font-size="34" letter-spacing="12" fill="#c99a3c">MISSISSIPPI · ANOS 1930</text>
+ <text x="540" y="390" text-anchor="middle" font-family="PlayI" font-size="80" fill="#f3dfae">A encruzilhada</text>
+</g>
+

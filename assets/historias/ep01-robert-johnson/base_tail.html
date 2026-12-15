@@ -1,0 +1,24 @@
+<g id="hdr"><text x="540" y="140" text-anchor="middle" font-family="OswL" font-size="30" letter-spacing="9" fill="#c99a3c">JAZZCASTIC HISTÓRIAS · ROBERT JOHNSON</text></g>
+<rect width="1080" height="1920" filter="url(#grain)" pointer-events="none"/>
+<rect width="1080" height="1920" fill="url(#vig)"/>
+</svg><div id="cap"></div></div>
+<script>
+const NS='http://www.w3.org/2000/svg';const $=id=>document.getElementById(id);
+function mk(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+const rnd=(s=>()=>(s=(s*9301+49297)%233280)/233280)(7);
+const stars=[];for(let i=0;i<40;i++)stars.push(mk('circle',{cx:rnd()*1080,cy:rnd()*1000,r:1+rnd()*2,fill:'#f3e6c6'},$('stars')));
+let SC=[],CAPS=[],HI=/x^/;window.setScenes=(s,c)=>{SC=s;CAPS=c||[]};
+const ease=x=>x<0?0:x>1?1:x*x*(3-2*x);
+const fin=(id,a,b)=>ease((T-a)/.4)*(b===undefined?1:1-ease((T-b)/.4));
+let T=0;
+window.render=function(t){T=t;
+ const ids=[...new Set(SC.map(s=>s[0]))];
+ document.querySelectorAll('svg > g[id]').forEach(g=>{if(g.id!='hdr'&&!ids.includes(g.id))g.style.display='none'});
+ ids.forEach(id=>{let o=0,a0=0;SC.forEach(([sid,a,b])=>{if(sid!=id)return;const v=Math.min(a<=0?1:ease((t-a)/.4),b>=66?1:ease((b-t)/.4));if(v>o){o=v;a0=a}});
+  const el=$(id);el.setAttribute('opacity',Math.min(1,o));el.style.display=o<=0?'none':'';
+  if(id!='face'){const z=1+.04*Math.max(0,Math.min(1,(t-a0)/8));el.setAttribute('transform',`translate(540,960) scale(${z}) translate(-540,-960)`)}});
+ $('turb').setAttribute('seed',Math.floor(t*12)%50);
+ stars.forEach((s,i)=>s.setAttribute('opacity',.4+.6*Math.abs(Math.sin(t*1.5+i))));
+ if(window.anim)anim(t);
+ const c=CAPS.find(z=>t>=z[0]&&t<z[1]+.15);$('cap').innerHTML=c?c[2].replace(HI,'<b>$1</b>'):'';
+};
