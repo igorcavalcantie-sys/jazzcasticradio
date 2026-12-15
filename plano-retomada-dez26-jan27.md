@@ -128,3 +128,13 @@ Os horários são um ponto de partida. Depois da viagem, confira nos Insights qu
 - **Semana 1:** olhar os números da série (qual vídeo teve mais compartilhamentos, se PT ou EN foi melhor). Gravar os 4 spots da sessão de calibragem (`locucao/ordem-de-gravacao.md`).
 - **Ritmo sustentável:** 1 sessão de gravação por semana + 2 posts por semana. Se a série da estrada funcionar, ela vira o carro-chefe (cada episódio já é peça de portfólio).
 - **La Campesina:** o gerente não respondeu. Sem drama: pode mandar um último "oi" leve em janeiro ou partir para outro parceiro local. Não é um projeto que depende dele.
+
+---
+
+## Status final antes da viagem (15/12)
+| Data | Vídeo | Status |
+|---|---|---|
+| 14/12 | Good evening, night drivers (EN) | ✅ postado |
+| 18/12, 19h | Boa noite, motorista (carro, música Hot Heat) | ✅ pronto para agendar |
+| 24/12, 17h | Plantão de Natal (animação) | ✅ pronto para agendar |
+| 31/12, 11h | Virada do ano (**versão animação**, flauta Auld Lang Syne) | ✅ pronto para agendar |
