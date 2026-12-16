@@ -87,3 +87,37 @@
 - Causa da morte incerta: envenenamento (versão mais conhecida) ou doença. São 3 marcos de túmulo (Morgan City, Quito e Greenwood) e 2 fotos autenticadas.
 - John Hammond, *From Spirituals to Swing*, Carnegie Hall, 23/12/1938: os discos de Johnson foram tocados do palco.
 - *King of the Delta Blues Singers* (Columbia, 1961). A frase de Keith Richards ("quem é o outro cara?") foi dita por ele em entrevistas e na autobiografia. A frase de Clapton está no texto dele para a caixa *The Complete Recordings* (1990). Covers: Rolling Stones ("Love in Vain") e Cream ("Crossroads").
+
+---
+
+## Publicação: episódio longo (16:9, 7min11s), aprovado em 16/12
+
+**Título:** Robert Johnson e a encruzilhada: a lenda do blues que vendeu a alma? | Jazzcastic Histórias #1
+
+**Descrição:**
+> Meia-noite, Mississippi, anos 1930. Um garoto que tocava mal some por um tempo e volta tocando como ninguém. A explicação que ficou foi a mais assustadora: ele teria vendido a alma ao diabo numa encruzilhada.
+>
+> Neste primeiro episódio da Jazzcastic Histórias, a gente separa a lenda do que dá pra confirmar: de onde veio a história da encruzilhada, as 29 músicas gravadas em 1936 e 1937, os três túmulos, as duas fotos e a influência que chegou aos Rolling Stones e a Eric Clapton.
+>
+> Narração: Igor Cavalcanti, locutor da Jazzcastic FM 88.2.
+> Música, cultura e história. Ouça: https://jazzcastic882fm.site.radio.br/
+>
+> Capítulos
+> 0:00 Abertura
+> 0:59 Capítulo 1 · O garoto que tocava mal
+> 2:03 Capítulo 2 · A encruzilhada
+> 3:07 Capítulo 3 · 29 músicas
+> 4:12 Capítulo 4 · Três túmulos
+> 5:17 Capítulo 5 · O cara que tocava como dois
+> 6:32 Encerramento
+>
+> Trilha: "Tacklebox Blues", Mini Vandals (Biblioteca de Áudio do YouTube).
+> Ilustrações originais da Jazzcastic: pessoas representadas apenas em silhueta.
+>
+> #RobertJohnson #Blues #HistóriaDaMúsica #JazzcasticHistórias #Crossroads
+
+**Tags:** robert johnson, blues, encruzilhada, crossroads, delta blues, história da música, mississippi, jazzcastic, jazzcastic histórias, eric clapton, rolling stones
+
+**Miniatura:** usar o quadro do diabo na encruzilhada (abertura, ~0:20) com o texto "VENDEU A ALMA?" em dourado.
+
+**Montagem:** `assets/historias/ep01-robert-johnson/horizontal/` (fundo 16:9 + `build.py`). Câmera à esquerda, animação vertical à direita, tela cheia nos trechos olhando para a câmera. Áudio: −14 LUFS, pico −1,4 dB.
