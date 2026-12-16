@@ -42,6 +42,8 @@ Os 3 cortes têm vídeo de referência com o áudio original, para você ouvir o
 > The infant of Krypton / is now the Man of Steel: / **Superman!** //
 > To best be in a position to use his amazing powers / in a never-ending battle for truth and justice, / Superman has assumed the disguise of **Clark Kent**, / mild-mannered reporter / for a great metropolitan newspaper.
 
+> **16/12:** Cortes B e C ficam em espera (exigem várias vozes na mesma sessão). Versão EN 16:9: o quadradinho ficou com a boca fora de sincronia. Igor pediu para deixar quieto por enquanto; corrigir antes de publicar no YouTube.
+
 ### Corte B: A Redação (2:15–3:18 · ~60s) · 4 personagens
 | Personagem | Voz |
 |---|---|
@@ -77,6 +79,7 @@ Tem vilão (personagem) **e** locutor de rádio dando notícia urgente (notícia
 - Por isso, **grave sempre com a câmera ligada**: luz natural, fone e microfone no pedestal.
 
 ### Como gravar
+- **Em pé**, como os dubladores profissionais: o tórax fica livre e a voz sai com mais apoio. Microfone e Tab na altura da boca e dos olhos.
 - Assista ao vídeo de referência 2 ou 3 vezes antes, só ouvindo o tempo.
 - Grave **cada personagem num take separado** e diga o nome antes ("Chefe, take 1…"). Eu encaixo cada fala na boca do personagem.
 - Não precisa ser perfeito na sincronia labial: em desenho de 1941 a boca é bem livre, e eu ajusto o tempo na edição.
