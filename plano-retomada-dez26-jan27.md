@@ -135,6 +135,8 @@ Os horários são um ponto de partida. Depois da viagem, confira nos Insights qu
 | Data | Vídeo | Status |
 |---|---|---|
 | 14/12 | Good evening, night drivers (EN) | ✅ postado |
+| 16/12, 18h | Dublagem: narrador de desenho de 1941 (PT, Reel) | ✅ agendado |
+| 17/12, 18h | Teaser Jazzcastic Histórias (estreia 06/01) | ✅ agendado |
 | 18/12, 19h | Boa noite, motorista (carro, música Hot Heat) | ✅ agendado |
 | 24/12, 17h | Plantão de Natal (animação) | ✅ agendado |
 | 31/12, 11h | Virada do ano (**versão animação**, flauta Auld Lang Syne) | ✅ agendado |
