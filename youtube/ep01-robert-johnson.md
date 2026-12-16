@@ -121,3 +121,65 @@
 **Miniatura:** usar o quadro do diabo na encruzilhada (abertura, ~0:20) com o texto "VENDEU A ALMA?" em dourado.
 
 **Montagem:** `assets/historias/ep01-robert-johnson/horizontal/` (fundo 16:9 + `build.py`). Câmera à esquerda, animação vertical à direita, tela cheia nos trechos olhando para a câmera. Áudio: −14 LUFS, pico −1,4 dB.
+
+---
+
+## Publicação: 5 Shorts / Reels (aprovados em 17/12)
+
+### Calendário (programar tudo antes da viagem)
+| Data | Hora | YouTube | Instagram |
+|---|---|---|---|
+| Qua 06/01 | 18h | **Episódio longo** | Story: "episódio novo no YouTube" + figurinha de link |
+| Qui 07/01 | 18h | Short 2 · A encruzilhada | Reel · A encruzilhada |
+| Sáb 09/01 | 11h | Short 1 · O garoto que tocava mal | Reel · O garoto que tocava mal |
+| Seg 11/01 | 18h | Short 3 · 29 músicas | Reel · 29 músicas |
+| Qua 13/01 | 18h | Short 4 · Três túmulos | Reel · Três túmulos |
+| Sex 15/01 | 18h | Short 5 · O cara que tocava como dois | Reel · O cara que tocava como dois |
+
+- O episódio longo sai primeiro, para cada Short já ter para onde levar.
+- A encruzilhada abre a sequência porque é o gancho mais forte. Os outros seguem a ordem da história.
+- 18h é antes do Jazzcastic Unwind (19h), para quem chega pelo vídeo encontrar a rádio no ar.
+- **YouTube:** em cada Short, preencher "Vídeo relacionado" com o episódio longo (aparece um link clicável no Short).
+- **Instagram:** no Reel, compartilhar também no feed. O episódio longo não vai para o Instagram (7 min). O caminho é o link na bio/story.
+
+### Short 2 · A encruzilhada
+**Título (YouTube):** Robert Johnson vendeu a alma ao diabo? A lenda nem era dele #shorts
+**Legenda:**
+> Meia-noite, uma encruzilhada no Mississippi e um pacto com o diabo. A lenda mais famosa do blues tem um detalhe que quase ninguém conta: ela era contada sobre outro músico.
+>
+> Episódio completo: Jazzcastic Histórias #1, no YouTube.
+> #RobertJohnson #Blues #Crossroads #HistóriaDaMúsica #JazzcasticHistórias
+
+### Short 1 · O garoto que tocava mal
+**Título (YouTube):** Antes da lenda, Robert Johnson tocava MAL #shorts
+**Legenda:**
+> Antes de virar lenda, Robert Johnson era o garoto que pegava o violão no intervalo dos bailes… e tocava mal. Até que sumiu. E quando voltou, ninguém entendeu nada.
+>
+> Episódio completo: Jazzcastic Histórias #1, no YouTube.
+> #RobertJohnson #Blues #SonHouse #HistóriaDaMúsica #JazzcasticHistórias
+
+### Short 3 · 29 músicas
+**Título (YouTube):** 29 músicas. Foi tudo que Robert Johnson gravou #shorts
+**Legenda:**
+> Duas sessões, em 1936 e 1937. Vinte e nove músicas. E dizem que ele gravou de costas, virado pra parede. Por quê? Ninguém sabe ao certo.
+>
+> Episódio completo: Jazzcastic Histórias #1, no YouTube.
+> #RobertJohnson #Blues #DeltaBlues #HistóriaDaMúsica #JazzcasticHistórias
+
+### Short 4 · Três túmulos
+**Título (YouTube):** Três túmulos, duas fotos e nenhuma certeza: Robert Johnson #shorts
+**Legenda:**
+> Ele morreu aos 27 anos, em 1938, e até hoje ninguém sabe ao certo do quê. Existem três túmulos com o nome dele no Mississippi. Se isso não é blues, eu não sei o que é.
+>
+> Episódio completo: Jazzcastic Histórias #1, no YouTube.
+> #RobertJohnson #Blues #Mississippi #HistóriaDaMúsica #JazzcasticHistórias
+
+### Short 5 · O cara que tocava como dois
+**Título (YouTube):** "Quem é o outro cara tocando?" Não tinha outro cara #shorts
+**Legenda:**
+> Keith Richards ouviu Robert Johnson pela primeira vez e perguntou quem era o outro guitarrista. Não tinha outro. Era um homem e um violão. O garoto que tocava mal virou professor de uma geração inteira.
+>
+> Episódio completo: Jazzcastic Histórias #1, no YouTube.
+> #RobertJohnson #Blues #RollingStones #EricClapton #JazzcasticHistórias
+
+Trilha de todos: "Tacklebox Blues", Mini Vandals (Biblioteca de Áudio do YouTube, sem atribuição obrigatória).
