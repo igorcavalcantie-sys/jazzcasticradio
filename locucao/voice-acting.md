@@ -13,7 +13,7 @@
 Fonte: archive.org/details/superman-1941_202406 (Public Domain Mark).
 Os 3 cortes têm vídeo de referência com o áudio original, para você ouvir o tempo de cada fala.
 
-### Corte A: O Narrador (1:00–2:16 do desenho · ~75s)
+### Corte A: O Narrador (0:54–2:15 do desenho · ~80s) · referência: `Referencia-CorteA-Narrador.mp4`
 **Personagem:** narrador épico dos anos 40. Voz grave, ritmo de cinejornal, cresce até o "Superman!".
 **Portfólio:** narração e trailer. Dá para gravar em **PT e em EN** (o texto original em inglês é de 1941 e também é domínio público).
 
@@ -61,13 +61,14 @@ Os 3 cortes têm vídeo de referência com o áudio original, para você ouvir o
 > **LOIS**: Obrigada, chefe! //
 > **CLARK**: Mas, Lois… / Chefe, / o senhor não acha que é uma missão perigosa?
 
-### Corte C: O Vilão e o Plantão (5:20–6:31 · ~70s) · o melhor para o portfólio
+### Corte C: O Vilão e o Plantão (5:23–6:31 · ~68s) · o melhor para o portfólio · referência: `Referencia-CorteC-Vilao-e-Plantao.mp4`
+Tempos abaixo = cronômetro do vídeo de referência.
 Tem vilão (personagem) **e** locutor de rádio dando notícia urgente (notícias), na mesma cena.
 
-> **VILÃO** *(5:22, para a Lois amarrada)*: Então você quer uma matéria? / Eu vou te dar uma matéria. / A maior história de **destruição** / que o mundo já viu! //
-> **VILÃO** *(5:59, depois do raio)*: Que tal essa matéria, / senhorita Lane? //
-> **LOCUTOR DE RÁDIO** *(6:08, plantão urgente, estilo anos 40)*: Cumprindo sua ameaça, / o cientista maluco, / cujos avisos mantinham a cidade aterrorizada, / iniciou sua onda de destruição / ao soar da meia-noite. / O impacto mortal do seu raio misterioso / destruiu a famosa Ponte da Torre, / lançando carros e pedestres no rio. / A polícia pede que todos / permaneçam em suas casas. //
-> **CLARK** *(6:28)*: Isso parece um trabalho / para o **Superman**.
+> **VILÃO** *(0:02, para a Lois amarrada)*: Então você quer uma matéria? / Eu vou te dar uma matéria. / A maior história de **destruição** / que o mundo já viu! //
+> **VILÃO** *(0:17 e de novo 0:38, depois do raio)*: Que tal essa matéria, / senhorita Lane? //
+> **LOCUTOR DE RÁDIO** *(0:42, plantão urgente, estilo anos 40)*: Cumprindo sua ameaça, / o cientista maluco, / cujos avisos mantinham a cidade aterrorizada, / iniciou sua onda de destruição / ao soar da meia-noite. / O impacto mortal do seu raio misterioso / destruiu a famosa Ponte da Torre, / lançando carros e pedestres no rio. / A polícia pede que todos / permaneçam em suas casas. //
+> **CLARK** *(1:02)*: Isso parece um trabalho / para o **Superman**.
 
 ### Como gravar
 - Assista ao vídeo de referência 2 ou 3 vezes antes, só ouvindo o tempo.
