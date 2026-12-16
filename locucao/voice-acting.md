@@ -84,9 +84,27 @@ Tem vilão (personagem) **e** locutor de rádio dando notícia urgente (notícia
 - Grave **cada personagem num take separado** e diga o nome antes ("Chefe, take 1…"). Eu encaixo cada fala na boca do personagem.
 - Não precisa ser perfeito na sincronia labial: em desenho de 1941 a boca é bem livre, e eu ajusto o tempo na edição.
 
+
+## Projeto 2: Nosferatu (1922), "A travessia"
+Fonte: archive.org/details/nosferatu-1922_202504 (Public Domain Mark). Filme mudo, então **não tem sincronia labial**: só narrador, no seu ritmo.
+Montagem: 5 trechos do filme (1009.7–1028.6s, 1068.7–1092.7s, 1104.0–1125.3s, 1149.6–1191.8s, 1200.5–1214.9s), 2 minutos no total. Os letreiros do filme foram tirados: a narração substitui os letreiros.
+Vídeos-guia: `Referencia-Nosferatu-PT.mp4` e `-EN.mp4`, com cronômetro e o texto aparecendo na hora de falar.
+**Personagem:** narrador de conto de terror ao pé da fogueira. Grave, baixo, sem pressa. As pausas fazem metade do trabalho.
+
+| Tempo | PT | EN |
+|---|---|---|
+| 0:00 | Os cocheiros se recusaram a ir adiante. / Dali pra frente, disseram, / começava a terra dos fantasmas. | The coachmen refused to go any further. / Beyond this point, they said, / lay the land of phantoms. |
+| 0:10 | Ele seguiu sozinho. / E atravessou a ponte. | So he went on alone. / And crossed the bridge. |
+| 0:19 | Do outro lado, / alguém já esperava por ele. // Uma carruagem negra. | On the other side, / someone was already waiting for him. // A black carriage. |
+| 0:31 | Um cocheiro coberto da cabeça aos pés. / Nenhuma palavra. / Só um gesto: suba. | A driver covered from head to toe. / Not a word. / Just a gesture: get in. |
+| 0:43 | E a carruagem partiu… rápido demais. / Como se os cavalos tivessem pressa / de chegar antes da meia-noite. | And the carriage took off… far too fast. / As if the horses were in a hurry / to arrive before midnight. |
+| 1:05 | O castelo. // Portões abertos. / Nenhum criado. / Nenhum som. | The castle. // Gates wide open. / No servants. / Not a sound. |
+| 1:23 | E então, / da escuridão do arco, / ele apareceu. // Alto. / Magro. / Imóvel. | And then, / out of the darkness of the archway, / he appeared. // Tall. / Thin. / Motionless. |
+| 1:42 | O Conde. | The Count. |
+| 1:47 | “Você está atrasado”, disse ele. / “Já é quase meia-noite.” // E os dois sumiram na escuridão do castelo. | “You are late,” he said. / “It is almost midnight.” // And the two of them vanished into the darkness of the castle. |
+
 ---
 
 ## Próximos da fila
-- **Nosferatu (1922):** a chegada ao castelo e o encontro com o Conde. Filme mudo, então a voz é 100% sua (Conde Orlok sussurrado + narrador).
 - **Night of the Living Dead (1968):** a cena de abertura no cemitério ("They're coming to get you, Barbara!"). Serve para terror e suspense, em PT e EN.
 - **Crônicas do Igor animadas:** é só mandar uma crônica que eu proponho os personagens e o visual.
