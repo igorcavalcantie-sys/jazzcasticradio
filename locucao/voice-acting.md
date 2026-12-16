@@ -15,6 +15,7 @@ Os 3 cortes têm vídeo de referência com o áudio original, para você ouvir o
 
 ### Corte A: O Narrador (0:54–2:15 do desenho · ~80s) · referência: `Referencia-CorteA-Narrador.mp4`
 **Personagem:** narrador épico dos anos 40. Voz grave, ritmo de cinejornal, cresce até o "Superman!".
+**Status:** PT gravado e montado em 16/12 (16:9 + vertical, trilha sintetizada própria, provisória). EN pendente.
 **Portfólio:** narração e trailer. Dá para gravar em **PT e em EN** (o texto original em inglês é de 1941 e também é domínio público).
 
 **PT:**
