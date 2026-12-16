@@ -124,7 +124,7 @@
 
 ---
 
-## Publicação: 5 Shorts / Reels (aprovados em 17/12)
+## Publicação: 5 Shorts / Reels (aprovados em 16/12)
 
 ### Calendário (programar tudo antes da viagem)
 | Data | Hora | YouTube | Instagram |
