@@ -71,6 +71,11 @@ Tem vilão (personagem) **e** locutor de rádio dando notícia urgente (notícia
 > **LOCUTOR DE RÁDIO** *(0:42, plantão urgente, estilo anos 40)*: Cumprindo sua ameaça, / o cientista maluco, / cujos avisos mantinham a cidade aterrorizada, / iniciou sua onda de destruição / ao soar da meia-noite. / O impacto mortal do seu raio misterioso / destruiu a famosa Ponte da Torre, / lançando carros e pedestres no rio. / A polícia pede que todos / permaneçam em suas casas. //
 > **CLARK** *(1:02)*: Isso parece um trabalho / para o **Superman**.
 
+### Padrão de montagem (decidido em 16/12)
+- **YouTube (16:9):** a câmera do Igor gravando aparece num quadradinho pequeno no canto inferior direito, com moldura dourada e a boca sincronizada com a fala. Mostra que tem uma pessoa real por trás (não é IA), o que também conta para a monetização.
+- **Reels/Shorts (vertical):** sem o quadradinho. Título no alto, desenho no meio, crédito embaixo.
+- Por isso, **grave sempre com a câmera ligada**: luz natural, fone e microfone no pedestal.
+
 ### Como gravar
 - Assista ao vídeo de referência 2 ou 3 vezes antes, só ouvindo o tempo.
 - Grave **cada personagem num take separado** e diga o nome antes ("Chefe, take 1…"). Eu encaixo cada fala na boca do personagem.
