@@ -38,6 +38,38 @@ Sem anunciar viagem no ar. Para quem ouve, a programação segue normal durante 
 | 45:54 | Música | J24 Clarence Williams' Blue Five · Of All the Wrongs You Done to Me (1924) |
 | 48:57 | **Encerramento do ano** (fala, com J31 baixinho por baixo) | J31 Paul Whiteman · Whispering (1920) |
 
+### Decks no WebDJ (duas playlists lado a lado)
+Use os arquivos da pasta `Ao vivo 17-12 - na ordem do roteiro` (01 a 15). Alternando os decks, a próxima música está sempre carregada no deck parado.
+
+- **Deck A (ímpares):** 01 J01 · 03 J22 · 05 B01 · 07 B14 · 09 J18 · 11 J05 · 13 J15 · 15 J31
+- **Deck B (pares):** 02 J21 · 04 B26 · 06 B03 · 08 B09 · 10 J19 · 12 J08 · 14 J24
+
+Como fazer as passagens:
+- **Música → música (emendada):** quando faltarem uns 5 segundos, solta o outro deck e faz um crossfade curto. Os discos de 78 terminam seco, então não precisa de transição longa.
+- **Música → fala:** deixa a música terminar, abre o microfone e fala. Ou entra falando nos últimos segundos, com a música baixando.
+- **Fala → música:** última frase da fala ("Kid Ory.") e já solta o play.
+- **Encerramento:** solta J31 (deck A) bem baixinho no começo da fala e sobe no fim, depois do bordão.
+
+---
+
+## Cortes para Reels / Shorts (gravação do Zoom)
+Cada fala vira um corte vertical de 30–60s: Igor falando + os primeiros 10–15s da música que entra em seguida. Só faixas que passaram no teste de direitos.
+
+| Corte | Fala | Gancho (primeira frase do corte) | Música que entra |
+|---|---|---|---|
+| 1 | Fala 3 | "O blues dos anos 20 tinha dona. Ou melhor: donas." | B26 Mamie Smith |
+| 2 | Fala 4 | "A próxima música se chama Down Hearted Blues." | B14 Lucille Hegamin |
+| 3 | Fala 5 | "1922. Um garoto de 18 anos entra no estúdio pela primeira vez." | J18 Fats Waller |
+| 4 | Fala 7 | "Um nome que você conhece: Louis Armstrong." | J15 Fletcher Henderson |
+| 5 | Encerramento | "Essas músicas têm cem anos. E continuam vivas." | J31 Whispering |
+| 6 (opcional) | Abertura | "Hoje a gente vai voltar cem anos." | J01 Kid Ory |
+
+**Para os cortes ficarem limpos na gravação:**
+- Depois de dizer o nome da música que acabou ("Ida Cox, Graveyard Dream Blues."), **respira e faz uma pausa de 1 segundo** antes de começar a história nova. É nessa pausa que o corte entra.
+- Na frase-gancho, **olha para a câmera**.
+- Fica **centralizado no quadro**: o vertical é recortado do meio da imagem.
+- Mesma roupa e mesma posição o programa inteiro.
+
 ---
 
 ## Falas
