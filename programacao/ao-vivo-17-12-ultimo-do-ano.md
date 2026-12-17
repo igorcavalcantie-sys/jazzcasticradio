@@ -3,7 +3,9 @@
 **Tema:** "Os primeiros discos": jazz e blues gravados entre 1920 e 1924, o começo de tudo.
 **Duração:** cerca de 1 hora (15 músicas, ~46 min de música + ~12 min de fala). Para esticar, a playlist completa tem 62 faixas.
 **Arquivos:** códigos J (jazz) e B (blues) = número no nome do arquivo nos pacotes `Jazzcastic Jazz 1918-1925` e `Jazzcastic Blues 1918-1925`.
-**Antes de entrar no ar no YouTube:** fazer o teste de direitos (vídeo `Teste-direitos-playlist.mp4`, ver o fim deste arquivo).
+**Teste de direitos feito em 17/12:** 10 faixas foram reivindicadas no YouTube e saíram do roteiro e da live (lista abaixo). O roteiro já está ajustado.
+
+**Não tocar na live do YouTube:** J03 Tears · J10 Riverboat Shuffle · J11 Copenhagen · J12 Lazy Daddy · J14 Dicty Blues · J23 Bugle Call Blues · B08 Chirping the Blues · B25 Down Home Blues · B27 Arkansas Blues · B29 Kansas City Man Blues. Na rádio (Taaqui) podem tocar normalmente.
 
 Sem anunciar viagem no ar. Para quem ouve, a programação segue normal durante as festas.
 
@@ -15,26 +17,26 @@ Sem anunciar viagem no ar. Para quem ouve, a programação segue normal durante 
 |---|---|---|
 | 0:00 | **Abertura** (fala) | |
 | 1:30 | Música | J01 Kid Ory · Ory's Creole Trombone (1922) |
-| 4:50 | Fala 2: New Orleans → Chicago | |
-| 5:40 | Música | J03 King Oliver · Tears (1923) |
-| 9:00 | Música (emendada) | J21 Friars Society Orchestra · Tiger Rag (1922) |
-| 11:30 | Fala 3: as rainhas do blues | |
-| 12:30 | Música | B26 Mamie Smith · Fare Thee Honey Blues (1920) |
-| 15:30 | Música | B01 Ma Rainey · Lucky Rock Blues (1924) |
-| 18:45 | Música | B03 Ida Cox · Graveyard Dream Blues (1923) |
-| 21:50 | Fala 4: uma música, duas cantoras | |
-| 22:40 | Música | B14 Lucille Hegamin · Down Hearted Blues (1923) |
-| 25:20 | Música | B08 Alberta Hunter · Chirping the Blues (1923) |
-| 28:30 | Fala 5: o garoto de 18 anos | |
-| 29:15 | Música | J18 Fats Waller · Muscle Shoals Blues (1922) |
-| 32:35 | Música | J19 New Orleans Rhythm Kings · Tin Roof Blues (1923) |
-| 35:35 | Fala 6: Bix e a primeira de Hoagy | |
-| 36:20 | Música | J10 Wolverine Orchestra · Riverboat Shuffle (1924) |
-| 39:00 | Música | J11 Wolverine Orchestra · Copenhagen (1924) |
-| 41:40 | Fala 7: Armstrong chega a Nova York | |
-| 42:30 | Música | J15 Fletcher Henderson · Naughty Man (1924) |
-| 45:50 | Música | J24 Clarence Williams' Blue Five · Of All the Wrongs You Done to Me (1924) |
-| 48:55 | **Encerramento do ano** (fala, com J31 baixinho por baixo) | J31 Paul Whiteman · Whispering (1920) |
+| 4:50 | Fala 2: Chicago e o Friars Inn | |
+| 5:40 | Música | J21 Friars Society Orchestra · Tiger Rag (1922) |
+| 8:12 | Música (emendada) | J22 Friars Society Orchestra · Panama (1922) |
+| 10:50 | Fala 3: as rainhas do blues | |
+| 11:50 | Música | B26 Mamie Smith · Fare Thee Honey Blues (1920) |
+| 14:51 | Música | B01 Ma Rainey · Lucky Rock Blues (1924) |
+| 18:04 | Música | B03 Ida Cox · Graveyard Dream Blues (1923) |
+| 21:07 | Fala 4: uma música, duas cantoras | |
+| 21:57 | Música | B14 Lucille Hegamin · Down Hearted Blues (1923) |
+| 24:34 | Música | B09 Alberta Hunter · Daddy Blues (1922) |
+| 27:55 | Fala 5: o garoto de 18 anos | |
+| 28:40 | Música | J18 Fats Waller · Muscle Shoals Blues (1922) |
+| 32:01 | Música | J19 New Orleans Rhythm Kings · Tin Roof Blues (1923) |
+| 35:01 | Fala 6: Original Memphis Five | |
+| 35:46 | Música | J05 Original Memphis Five · Bee's Knees (1922) |
+| 39:03 | Música | J08 Original Memphis Five · Farewell Blues (1923) |
+| 41:45 | Fala 7: Armstrong chega a Nova York | |
+| 42:35 | Música | J15 Fletcher Henderson · Naughty Man (1924) |
+| 45:54 | Música | J24 Clarence Williams' Blue Five · Of All the Wrongs You Done to Me (1924) |
+| 48:57 | **Encerramento do ano** (fala, com J31 baixinho por baixo) | J31 Paul Whiteman · Whispering (1920) |
 
 ---
 
@@ -49,15 +51,14 @@ Sem anunciar viagem no ar. Para quem ouve, a programação segue normal durante 
 > Então pega o seu copo, / se acomoda, / e vem comigo. //
 > Pra começar: / Nova Orleans, / via Los Angeles. / Kid Ory.
 
-### Fala 2: New Orleans → Chicago (cerca de 50s)
+### Fala 2: Chicago e o Friars Inn (cerca de 50s)
 > Kid Ory e a Sunshine Orchestra, / 1922. / Uma banda de Nova Orleans gravando em Los Angeles. / É lembrada como uma das primeiras gravações de uma banda negra de jazz de Nova Orleans. //
-> Agora, / Chicago. / 1923. //
-> A banda do King Oliver. / No segundo cornet, / um garoto chamado Louis Armstrong. / No piano, / Lil Hardin, / que no ano seguinte ia se casar com ele. //
-> A música se chama "Tears". / E quem assina são os dois: / Lil e Louis. //
-> E logo depois, / um clássico: / "Tiger Rag".
+> Mas o jazz não ficou parado em Nova Orleans. / Subiu o rio. / Foi pra Chicago. //
+> E em Chicago, / num clube chamado Friars Inn, / tocava uma banda de rapazes, / vários deles vindos de Nova Orleans. / Friars Society Orchestra. / Pouco depois, / eles iam mudar de nome / pra New Orleans Rhythm Kings. //
+> Dois clássicos, / gravados em 1922: / "Tiger Rag" / e "Panama".
 
 ### Fala 3: as rainhas do blues (cerca de 1 min)
-> "Tiger Rag", / com a Friars Society Orchestra, / a banda que logo depois virou New Orleans Rhythm Kings. //
+> "Tiger Rag" / e "Panama", / com a Friars Society Orchestra. //
 > Agora, / o blues. / E o blues dos anos 20 tinha dona. / Ou melhor: / donas. //
 > Em agosto de 1920, / uma cantora chamada Mamie Smith gravou "Crazy Blues". / É considerada a primeira gravação de blues de uma cantora negra. / E vendeu tanto / que as gravadoras saíram correndo atrás de outras cantoras. //
 > Foi assim que o mundo conheceu Ma Rainey, / a "Mãe do Blues". / E Ida Cox. //
@@ -67,24 +68,24 @@ Sem anunciar viagem no ar. Para quem ouve, a programação segue normal durante 
 > Ida Cox, / "Graveyard Dream Blues". / Antes dela, / Ma Rainey / e Mamie Smith. //
 > Agora uma curiosidade. / A próxima música se chama "Down Hearted Blues". / Quem escreveu foi Alberta Hunter, / junto com a pianista Lovie Austin. //
 > Em 1923, / essa música virou o primeiro sucesso de uma tal de Bessie Smith. / Mas hoje você vai ouvir outra versão, / do mesmo ano, / com Lucille Hegamin. //
-> E depois, / a própria Alberta Hunter, / cantando com a banda do Fletcher Henderson.
+> E depois, / a própria Alberta Hunter, / em 1922, / com "Daddy Blues".
 
 ### Fala 5: o garoto de 18 anos (cerca de 45s)
-> Alberta Hunter, / "Chirping the Blues". //
+> Alberta Hunter, / "Daddy Blues". //
 > Agora, / um piano. / 1922. / Um garoto de 18 anos de Nova York / entra no estúdio pela primeira vez. //
 > O nome dele: / Thomas Waller. / Mas todo mundo ia conhecer ele como Fats. //
 > Fats Waller, / "Muscle Shoals Blues". / E depois, / os New Orleans Rhythm Kings, / com "Tin Roof Blues".
 
-### Fala 6: Bix e a primeira de Hoagy (cerca de 45s)
-> "Tin Roof Blues". / New Orleans Rhythm Kings, / 1923. //
-> Agora, / um cornet diferente de todos. / Bix Beiderbecke. / Em 1924, / ele tocava com os Wolverines. //
-> E a primeira música que eles vão tocar tem uma história. / "Riverboat Shuffle" / foi a primeira composição de um jovem chamado Hoagy Carmichael / a ser gravada. / Anos depois, / ele ia escrever "Stardust". //
-> Wolverines. / "Riverboat Shuffle" / e "Copenhagen".
+### Fala 6: Original Memphis Five (cerca de 45s)
+> "Tin Roof Blues". / New Orleans Rhythm Kings, / aquela mesma banda do Friars Inn, / agora com o nome novo. //
+> Agora, / Nova York. / Original Memphis Five. / O nome diz Memphis, / mas a banda era de Nova York. / E foi uma das que mais gravaram no comecinho dos anos 20. //
+> E repara na segunda música. / "Farewell Blues" / foi composta por músicos dos New Orleans Rhythm Kings. / Uma banda tocando a música da outra. //
+> Original Memphis Five: / "Bee's Knees" / e "Farewell Blues".
 
 ### Fala 7: Armstrong chega a Nova York (cerca de 50s)
-> Bix Beiderbecke e os Wolverines. //
-> E lembra do garoto do segundo cornet, / lá na banda do King Oliver? //
-> Em 1924, / Louis Armstrong deixa Chicago / e vai pra Nova York, / tocar na orquestra do Fletcher Henderson. / A maior orquestra negra da cidade. //
+> Original Memphis Five. //
+> Agora, / um nome que você conhece. / Louis Armstrong. / Em 1923, / ele tocava segundo cornet na banda do King Oliver, / em Chicago. //
+> Em 1924, / ele deixa Chicago / e vai pra Nova York, / tocar na orquestra do Fletcher Henderson. / A maior orquestra negra da cidade. //
 > Ouve "Naughty Man", / gravada no fim de 1924, / já com ele na banda. //
 > E depois, / Clarence Williams, / um pianista que reunia os melhores músicos em estúdio. / Naquele mesmo ano, / a banda dele gravou com Louis Armstrong e Sidney Bechet.
 
@@ -108,7 +109,7 @@ Sem anunciar viagem no ar. Para quem ouve, a programação segue normal durante 
 **Título:** Os primeiros discos de jazz e blues (1920–1924) · Último ao vivo do ano · Jazzcastic FM 88.2
 
 **Descrição:**
-> O último ao vivo do ano na Jazzcastic FM: uma viagem aos primeiros discos de jazz e blues, gravados há cem anos. King Oliver com o jovem Louis Armstrong, Kid Ory, Ma Rainey, Mamie Smith, Ida Cox, Alberta Hunter, Fats Waller, Bix Beiderbecke, Fletcher Henderson e muito mais.
+> O último ao vivo do ano na Jazzcastic FM: uma viagem aos primeiros discos de jazz e blues, gravados há cem anos. Kid Ory, Louis Armstrong, Ma Rainey, Mamie Smith, Ida Cox, Alberta Hunter, Fats Waller, Fletcher Henderson e muito mais.
 >
 > Todas as gravações são de 1920 a 1924 e estão em domínio público. Transferências dos discos de 78 rotações: Great 78 Project, Internet Archive.
 >

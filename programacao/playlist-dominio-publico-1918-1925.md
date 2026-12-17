@@ -15,6 +15,8 @@ Fonte: Great 78 Project (George Blood), Internet Archive. Arquivos normalizados 
 
 Domínio público não impede que o Content ID do YouTube marque uma faixa por engano (alguma gravadora pode ter registrado uma remasterização). Antes do ao vivo: subir um vídeo **privado** com trechos de algumas faixas e ver a aba "Verificações". Se alguma for marcada, tirar da playlist.
 
+**Teste de 17/12:** 10 faixas foram reivindicadas no Content ID (Sony e outras): J03, J10, J11, J12, J14, J23, B08, B25, B27, B29. Na maioria, "sem impacto"; quatro do Mamie Smith/King Oliver bloqueiam o vídeo em alguns países (Rússia). Ficam fora do YouTube; na rádio, liberadas.
+
 ## Jazz
 
 | # | Artista | Música | Ano | Fonte |
