@@ -124,6 +124,9 @@ Os horários são um ponto de partida. Depois da viagem, confira nos Insights qu
 ---
 
 ## Na volta (a partir de 05/01)
+- **Gravar o Nosferatu (PT e EN):** roteiro e vídeos-guia prontos em `locucao/voice-acting.md` (Projeto 2, "A travessia"). Pode ser feito ainda em Fortaleza, com o microfone de lapela, se sobrar tempo livre.
+- **Ao vivo de 17/12:** gravação pelo Zoom vira vídeo para o YouTube (ver `programacao/ao-vivo-17-12-ultimo-do-ano.md`).
+- **Superman EN 16:9:** corrigir o quadradinho fora de sincronia antes de publicar no YouTube.
 
 - **Semana 1:** olhar os números da série (qual vídeo teve mais compartilhamentos, se PT ou EN foi melhor). Gravar os 4 spots da sessão de calibragem (`locucao/ordem-de-gravacao.md`).
 - **Ritmo sustentável:** 1 sessão de gravação por semana + 2 posts por semana. Se a série da estrada funcionar, ela vira o carro-chefe (cada episódio já é peça de portfólio).
