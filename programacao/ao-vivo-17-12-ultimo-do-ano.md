@@ -220,3 +220,62 @@ Cada fala vira um corte vertical de 30–60s: Igor falando + os primeiros 10–1
 25:00  B29  Mamie Smith · Kansas City Man Blues (1923)
 25:25  B30  Mamie Smith And Her Jazz Hounds · Lonesome Mama Blues (1922)
 ```
+
+---
+
+## Publicação: vídeo do programa (gravação do Zoom, editado em 18/12)
+
+O programa foi ao ar na rádio em 17/12 (sem live no YouTube: a conta ainda não estava liberada). Igor gravou pelo Zoom; as músicas foram recolocadas a partir dos arquivos originais, na ordem em que tocaram.
+
+**Tempo real do programa:** Igor emendou as músicas em blocos (3 · 3 · 2 · 2 · 2 · 2) e fez a fala entre os blocos. A "Fala 3" (as rainhas do blues) não foi ao ar: entrou direto em Mamie Smith. No encerramento, recado para a esposa e para amigos e família.
+
+### YouTube (16:9, ~51 min)
+**Título:** Os primeiros discos de jazz e blues (1920–1924) · Último programa do ano · Jazzcastic FM 88.2
+
+**Descrição:**
+> O último programa ao vivo do ano na Jazzcastic FM 88.2: uma viagem aos primeiros discos de jazz e blues, gravados há cem anos. Kid Ory, Ma Rainey, Mamie Smith, Ida Cox, Alberta Hunter, Fats Waller, Fletcher Henderson e muito mais.
+>
+> Gravado durante a transmissão de 17 de dezembro de 2026. Todas as gravações são de 1920 a 1924 e estão em domínio público. Transferências dos discos de 78 rotações: Great 78 Project, Internet Archive.
+>
+> Locução: Igor Cavalcanti.
+> Ouça a Jazzcastic FM 24h: https://jazzcastic882fm.site.radio.br/
+>
+> 0:00 Abertura
+> 0:51 Kid Ory's Sunshine Orchestra · Ory's Creole Trombone (1922)
+> 4:14 Friars Society Orchestra · Tiger Rag (1922)
+> 6:45 Friars Society Orchestra · Panama (1922)
+> 9:24 Chicago e o Friars Inn
+> 10:18 Mamie Smith · Fare Thee Honey Blues (1920)
+> 13:19 Ma Rainey · Lucky Rock Blues (1924)
+> 16:29 Ida Cox · Graveyard Dream Blues (1923)
+> 19:29 Uma música, duas cantoras
+> 20:12 Lucille Hegamin · Down Hearted Blues (1923)
+> 22:49 Alberta Hunter · Daddy Blues (1922)
+> 26:08 O garoto de 18 anos
+> 26:48 Fats Waller · Muscle Shoals Blues (1922)
+> 30:09 New Orleans Rhythm Kings · Tin Roof Blues (1923)
+> 33:08 Original Memphis Five
+> 33:54 Original Memphis Five · Bee's Knees (1922)
+> 37:11 Original Memphis Five · Farewell Blues (1923)
+> 39:48 Armstrong chega a Nova York
+> 40:59 Fletcher Henderson · Naughty Man (1924)
+> 44:18 Clarence Williams' Blue Five · Of All the Wrongs You Done to Me (1924)
+> 47:21 Encerramento do ano · Paul Whiteman · Whispering (1920)
+
+**Tags:** jazz anos 20, blues anos 20, discos 78 rotações, domínio público, Kid Ory, Ma Rainey, Mamie Smith, Fats Waller, Fletcher Henderson, Louis Armstrong, história do jazz, rádio, Jazzcastic
+
+**Quando:** Qua 30/12, 19h (agendado). Fecha o ano antes da estreia da Jazzcastic Histórias (06/01).
+
+### Reels / Shorts (6 cortes, verticais)
+Todas as músicas passaram no teste de direitos de 17/12.
+
+| Quando | Corte | Título / legenda |
+|---|---|---|
+| Sáb 26/12, 11h | R4 · O garoto de 18 anos (34s) | **O garoto de 18 anos que virou Fats Waller** · 1922: um garoto de Nova York entra no estúdio pela primeira vez. Trecho do último ao vivo do ano na Jazzcastic FM. #jazz #fatswaller #historiadojazz #anos20 |
+| Qua 30/12, 19h | R1 · Voltando cem anos (63s) | **Hoje a gente volta cem anos** · Os primeiros discos de jazz e blues, com chiado e estalo de agulha. Programa completo no YouTube. #jazz #blues #discosdevinil #78rpm |
+| Sex 01/01, 18h | R6 · Cem anos, e continuam vivas (38s) | **Essas músicas têm cem anos. E continuam vivas.** · Hoje, gravações de 1926 entram em domínio público nos EUA. #dominiopublico #jazz #anonovo #historiadamusica |
+| Dom 03/01, 18h | R3 · Uma música, duas cantoras (38s) | **Uma música, duas cantoras (e uma tal de Bessie Smith)** · Down Hearted Blues, de Alberta Hunter e Lovie Austin, na voz de Lucille Hegamin (1923). #blues #bessiesmith #anos20 |
+| Dom 17/01, 11h | R5 · Armstrong chega a Nova York (41s) | **1924: Louis Armstrong chega a Nova York** · E entra na orquestra de Fletcher Henderson. #louisarmstrong #jazz #historiadojazz |
+| Ter 19/01, 18h | R2 · O jazz sobe o rio (33s) | **Como o jazz saiu de Nova Orleans e foi parar em Chicago** · Friars Society Orchestra, Tiger Rag (1922). #jazz #neworleans #chicago #anos20 |
+
+No YouTube, os Shorts vão com o mesmo título; em "Vídeo relacionado", apontar para o programa completo (a partir de 30/12).
