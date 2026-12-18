@@ -279,3 +279,8 @@ Todas as músicas passaram no teste de direitos de 17/12.
 | Ter 19/01, 18h | R2 · O jazz sobe o rio (33s) | **Como o jazz saiu de Nova Orleans e foi parar em Chicago** · Friars Society Orchestra, Tiger Rag (1922). #jazz #neworleans #chicago #anos20 |
 
 No YouTube, os Shorts vão com o mesmo título; em "Vídeo relacionado", apontar para o programa completo (a partir de 30/12).
+
+### Content ID no vídeo completo (18/12)
+No upload do vídeo completo apareceram mais reivindicações do que no teste de 25s: Of All the Wrongs, Muscle Shoals Blues, Fare Thee Honey Blues, Farewell Blues, Tin Roof Blues (identificada como Harry Raderman, gravação errada), Lucky Rock Blues, Panama, Naughty Man, entre outras. Todas com **"Não há impacto no vídeo"**: nada bloqueado, vídeo segue publicado. Os códigos "-7247-DNC" indicam um mesmo distribuidor que registra coletâneas de 78 rotações.
+
+**Decisão:** não contestar agora. Sem impacto, contestar não traz ganho e abre a chance de o reivindicante insistir. Rever quando o canal for monetizado: aí a receita desses trechos poderia ir para o reivindicante, e a contestação ("domínio público": gravações anteriores a 1926, EUA) passa a valer a pena, uma por uma, começando pelos erros de identificação.
