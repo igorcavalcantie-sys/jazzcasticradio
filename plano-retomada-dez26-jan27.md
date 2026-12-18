@@ -125,7 +125,7 @@ Os horários são um ponto de partida. Depois da viagem, confira nos Insights qu
 
 ## Na volta (a partir de 05/01)
 - **Gravar o Nosferatu (PT e EN):** roteiro e vídeos-guia prontos em `locucao/voice-acting.md` (Projeto 2, "A travessia"). Pode ser feito ainda em Fortaleza, com o microfone de lapela, se sobrar tempo livre.
-- **Ao vivo de 17/12:** gravação pelo Zoom vira vídeo para o YouTube (ver `programacao/ao-vivo-17-12-ultimo-do-ano.md`).
+- ~~**Ao vivo de 17/12:** gravação pelo Zoom vira vídeo para o YouTube~~ ✅ feito: vídeo e 6 Reels agendados (ver `programacao/ao-vivo-17-12-ultimo-do-ano.md`).
 - **Superman EN 16:9:** corrigir o quadradinho fora de sincronia antes de publicar no YouTube.
 
 - **Semana 1:** olhar os números da série (qual vídeo teve mais compartilhamentos, se PT ou EN foi melhor). Gravar os 4 spots da sessão de calibragem (`locucao/ordem-de-gravacao.md`).
@@ -146,3 +146,9 @@ Os horários são um ponto de partida. Depois da viagem, confira nos Insights qu
 | 21/12, 19h | Entre faixas: Lucille (Lazy Boy Blues → Hurts So Good Blues) | ✅ agendado |
 | 27/12, 19h | Funilaria Lataria Nova (batidas GTA + Yankee Doodle, US Navy Band) | ✅ agendado |
 | 29/12, 19h | Bright Side Car Wash (perseguição noturna + Aces High, Kevin MacLeod, CC BY 4.0: crédito obrigatório) | ✅ agendado |
+| 26/12, 11h | Reel ao vivo: O garoto de 18 anos (Fats Waller) | ✅ agendado |
+| 30/12, 19h | YouTube: programa completo "Os primeiros discos de jazz e blues" (ao vivo 17/12) + Reel Voltando cem anos | ✅ agendado |
+| 01/01, 18h | Reel ao vivo: Cem anos, e continuam vivas | ✅ agendado |
+| 03/01, 18h | Reel ao vivo: Uma música, duas cantoras | ✅ agendado |
+| 17/01, 11h | Reel ao vivo: Armstrong chega a Nova York | ✅ agendado |
+| 19/01, 18h | Reel ao vivo: O jazz sobe o rio | ✅ agendado |
