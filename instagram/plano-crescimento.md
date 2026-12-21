@@ -153,3 +153,27 @@ Melhor 3 posts bons do que 7 apressados — consistência vence volume.
 dobrar a base em 90 dias é um objetivo ambicioso mas plausível; um Reel que "estoura" pode acelerar muito. O que importa no mês 1 é **estabelecer as séries e descobrir qual tema compartilha mais**.
 
 Revisão mensal: os 3 posts com mais compartilhamentos → fazer variações deles no mês seguinte.
+
+---
+
+## Diagnóstico dos Reels de dezembro (prints de 21/12)
+
+| Reel | Views | Tempo médio | Reels pulados | Curtidas | Envios | Salvos |
+|---|---|---|---|---|---|---|
+| Estrada EN "Good evening, night drivers" (14/12, collab) | 264 | 9s de 39s | 62% (alto) | 12 | 3 | 0 |
+| Dublagem 1941 PT (16/12) | 212 | 8s de 1:26 | 76% (alto) | 5 | 1 | 0 |
+| Estrada PT "Boa noite, motorista" (18/12) | 330 | 7s de ~45s | 57% (mais baixo que o normal) | 9 | 1 | 0 |
+
+O "reel típico" da conta chega a ~700 views: os três ficaram abaixo.
+
+**Não é shadowban.** 40–59% das views vêm de não seguidores, e a aba Reels e o Explorar entregam. Com shadowban, os não seguidores caem para perto de zero.
+
+**O problema são os 3 primeiros segundos.** Nos gráficos de retenção, metade do público sai antes do 3º segundo. Na dublagem, a abertura são os créditos do desenho ("Directed by Dave Fleischer"). Nos da Estrada, a abertura é "boa noite" e a apresentação. O Instagram mede quem pula logo e para de mostrar o vídeo.
+
+**Regras a partir de agora:**
+1. **Frame 1 = o melhor momento.** Nada de logo, crédito ou "boa noite" na abertura: o logo vai no fim.
+2. **Rosto + texto grande no primeiro segundo,** com uma frase de curiosidade ("Esse desenho tem 85 anos. Eu dublei.").
+3. **20–35s.** Acima disso, só se o assunto prender muito.
+4. **Legenda na tela sempre** (muita gente assiste sem som).
+5. **Dar motivo para salvar e enviar:** curiosidade, fato, "manda pra quem…". O Você Sabia e os cortes do ao vivo têm isso.
+6. **Collab funciona:** o reel em collab teve a maior taxa de envios. Repetir.
