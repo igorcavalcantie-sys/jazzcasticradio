@@ -109,7 +109,8 @@ Vídeos-guia: `Referencia-Nosferatu-PT.mp4` e `-EN.mp4`, com cronômetro e o tex
 - **Reel vertical (38s), sem quadradinho com a imagem:** começa no Conde aparecendo no arco (montagem 82,5s → fim). Versões PT e EN.
   - Legenda PT: "Você está atrasado. Já é quase meia-noite." Narrei o Nosferatu, clássico do cinema mudo de 1922, de F. W. Murnau. Voz: Igor Cavalcanti, locutor da Jazzcastic FM 88.2. Filme em domínio público. #nosferatu #locucao #dublagem #cinemamudo #terror
   - Legenda EN: "You are late. It is almost midnight." I narrated Nosferatu, F. W. Murnau's 1922 silent classic. Voice: Igor Cavalcanti, host at Jazzcastic FM 88.2. Public domain film. #nosferatu #voiceover #voiceacting #silentfilm #horror
-- **Pendente (YouTube 16:9 com quadradinho):** regravar em pé, filmando, e acertar "head" (com o d), "Get in. // And the carriage", "ele apareceu. // Alto."
+- **YouTube 16:9 PT com quadradinho: feito em 21/12**, com o vídeo que Igor filmou em Fortaleza (áudio com declip). A imagem aparece em 3 blocos, só enquanto ele narra, sem piscar. Legendas e agenda em `locucao/nosferatu-publicacao.md` (YouTube 23/12 18h · Reel PT 23/12 19h · Reel EN 28/12 19h).
+- Pendente: versão EN 16:9 com imagem (precisa de gravação filmada em inglês). Ideia: 2º Reel com o começo da cena (ponte, carruagem negra, cocheiro).
 
 ---
 
