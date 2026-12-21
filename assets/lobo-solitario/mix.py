@@ -1,7 +1,7 @@
 import json,subprocess,sys,re
 P=sys.argv[1];M=json.load(open(f'{P}_meta.json'));T=M['total'];C=json.load(open(f'cfg_{P}.json'));tail=C.get('tail',2.5)
-off={'p1':0,'p2':55,'p3':100}[P]
-mus='aud/78_tin-root-blues_new-orleans-rhythm-kings_gbia0243728a.mp3'
+off={'p1':0,'p2':55,'p3':100,'v':20}[P]
+mus='aud/78_whispering_paul-whiteman-and-his-ambassador-orchestra-schonberger_gbia0120433a.mp3' if P=='v' else 'aud/78_tin-root-blues_new-orleans-rhythm-kings_gbia0243728a.mp3'
 ts=T-tail
 # pop de notificação
 subprocess.run(['ffmpeg','-loglevel','error','-y','-f','lavfi','-i','sine=f=1320:d=0.09','-f','lavfi','-i','sine=f=1980:d=0.09','-filter_complex','[0][1]amix=2,afade=t=out:st=0.01:d=0.08,volume=0.5','-ar','48000','pop.wav'],check=True)
