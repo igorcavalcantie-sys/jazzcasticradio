@@ -1,0 +1,117 @@
+{
+ "lead": 0.4,
+ "gap": 0.8,
+ "tail": 3.0,
+ "cut": [
+  [
+   85.3,
+   91.6
+  ]
+ ],
+ "gaps": {
+  "82": 1.6
+ },
+ "scenes": [
+  {
+   "img": "cena-p3c1-fuga",
+   "at": 0,
+   "z": [
+    1.55,
+    1.35
+   ],
+   "f": [
+    0.28,
+    0.42
+   ]
+  },
+  {
+   "img": "cena-p3c2-caixa",
+   "at": 9.4,
+   "z": [
+    1.0,
+    1.08
+   ],
+   "f": [
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "img": "cena-p3c3-rua",
+   "at": 23.5,
+   "z": [
+    1.0,
+    1.1
+   ],
+   "f": [
+    0.4,
+    0.55
+   ]
+  },
+  {
+   "img": "cena-p3c1-fuga",
+   "at": 44.2,
+   "z": [
+    1.0,
+    1.3
+   ],
+   "f": [
+    0.3,
+    0.42
+   ]
+  },
+  {
+   "img": "cena-p3c5-pedalando",
+   "at": 67.1,
+   "z": [
+    1.0,
+    1.08
+   ],
+   "f": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "img": "cena-p3c6-rua-vazia",
+   "at": 74.0,
+   "z": [
+    1.0,
+    1.1
+   ],
+   "f": [
+    0.5,
+    0.4
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "at": 0,
+   "off": 1.2,
+   "to": -1,
+   "style": "Lab",
+   "t": "O lobo solitário"
+  },
+  {
+   "at": 0,
+   "off": 1.2,
+   "to": -1,
+   "style": "Lab2",
+   "t": "PARTE 3 · A CARONA"
+  },
+  {
+   "at": 94.3,
+   "to": -1,
+   "style": "End",
+   "t": "{\\pos(540,560)}JAZZCASTIC FM 88.2\\N{\\fs44\\b0}Música, cultura e história"
+  }
+ ],
+ "fix": {
+  "Téu": "Téo",
+  "Valão": "valeu",
+  "Ela abriu": "Ele abriu",
+  "Ruma a boca": "Rumo à boca",
+  "Ruma": "Rumo"
+ }
+}

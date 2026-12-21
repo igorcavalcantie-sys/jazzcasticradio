@@ -1,0 +1,136 @@
+{
+ "lead": 0.4,
+ "gap": 0.8,
+ "tail": 2.6,
+ "gaps": {
+  "12": 1.4,
+  "69.2": 6.0,
+  "79.0": 6.0
+ },
+ "scenes": [
+  {
+   "img": "tela-p1c1-gancho",
+   "static": 1,
+   "at": 0
+  },
+  {
+   "img": "cena-p1c2-turma",
+   "at": 14.6,
+   "z": [
+    1.0,
+    1.08
+   ],
+   "f": [
+    0.5,
+    0.65
+   ]
+  },
+  {
+   "img": "cena-p1c3-conversa",
+   "at": 39.4,
+   "z": [
+    1.1,
+    1.0
+   ],
+   "f": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "img": "tela-p1c4-conversa-0",
+   "static": 1,
+   "at": 60.2
+  },
+  {
+   "img": "tela-p1c4-conversa-1",
+   "static": 1,
+   "at": 68.85,
+   "off": 0.3,
+   "pop": 1
+  },
+  {
+   "img": "tela-p1c4-conversa-2",
+   "static": 1,
+   "at": 68.85,
+   "off": 2.1,
+   "pop": 1
+  },
+  {
+   "img": "tela-p1c4-conversa-3",
+   "static": 1,
+   "at": 68.85,
+   "off": 3.9,
+   "pop": 1
+  },
+  {
+   "img": "tela-p1c4-conversa-4",
+   "static": 1,
+   "at": 78.6,
+   "off": 0.4,
+   "pop": 1
+  },
+  {
+   "img": "tela-p1c4-conversa-5",
+   "static": 1,
+   "at": 78.6,
+   "off": 1.9,
+   "pop": 1
+  },
+  {
+   "img": "tela-p1c4-conversa-6",
+   "static": 1,
+   "at": 78.6,
+   "off": 3.4,
+   "pop": 1
+  },
+  {
+   "img": "tela-p1c4-conversa-7",
+   "static": 1,
+   "at": 78.6,
+   "off": 4.9,
+   "pop": 1
+  },
+  {
+   "img": "cena-p1c5-interrogacao",
+   "at": 81.2,
+   "z": [
+    1.0,
+    1.1
+   ],
+   "f": [
+    0.55,
+    0.4
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "at": 0,
+   "off": 1.2,
+   "to": -1,
+   "style": "Lab",
+   "t": "O lobo solitário"
+  },
+  {
+   "at": 0,
+   "off": 1.2,
+   "to": -1,
+   "style": "Lab2",
+   "t": "PARTE 1 · O ORÇAMENTO"
+  },
+  {
+   "at": 86.1,
+   "off": 0.5,
+   "to": -1,
+   "style": "End",
+   "t": "{\\pos(540,1500)}Continua na Parte 2 →"
+  }
+ ],
+ "fix": {
+  "Tel": "Téo",
+  "Abia": "a Bia",
+  "descobriram": "descobrir",
+  "terça -feira": "terça-feira"
+ }
+}
