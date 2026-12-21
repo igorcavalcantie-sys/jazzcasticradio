@@ -14,11 +14,12 @@ Textos originais no Google Docs pessoal do Igor (links compartilhados em 21/12).
 - O mesmo homem: mora sozinho, sofá, cachorro do lado, jazz, luz baixa.
 - "Journey to the Stars": a TV mostra um talk show com um "comediante, ou era escritor?". É a entrevista do Liam em "A arte de não fazer nada".
 - "A visita" (ele mesmo, vindo de 10 anos no futuro) conversa com "Dez anos" ("Já fazem 10 anos", agora ele é o dono da escola).
+- **Confirmado pelo Igor (21/12): as conexões são intencionais.** Easter eggs pensados pra leitura separada e pra um possível livro. Toda adaptação tem que preservar essas conexões.
 - Dá pra fazer uma série com nome próprio. Ideia em aberto, nada decidido.
 
 ## Ordem sugerida
 1. **O lobo solitário** (ex-"médica do Renegade"): animação ficcionalizada em 3 partes, narração em 3ª pessoa, sem câmera. Roteiro em `o-lobo-solitario.md`. Decisão do Igor (21/12): nada de câmera, e ficcionalizar ao máximo pra ninguém se reconhecer.
-2. **A visita**: primeira animação. Curta (~2 min). Igor faz as duas vozes (ele jovem e ele 10 anos mais velho). Visual em silhueta noir.
+2. **A visita**: roteiro pronto em `a-visita.md` (21/12). Animação. Curta (~2 min). Igor faz as duas vozes (ele jovem e ele 10 anos mais velho). Visual em silhueta noir.
 3. **A arte de não fazer nada**: animação de talk show. Corte pro Reel: "E no que você pensa quando tá olhando pra parede?" até "nada".
 4. **Journey to the Stars**: peça falada pro Unwind, com as músicas tocando no ar. No Instagram, usar a biblioteca de música do app.
 5. **Dez anos**: YouTube longo. É a âncora emocional do universo.
