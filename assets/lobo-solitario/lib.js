@@ -1,6 +1,6 @@
 // personagens em silhueta, coords locais virados pra direita, pés em y=0, altura ~400
 const L=(pts,w)=>`<path d="M${pts.map(p=>p.join(' ')).join(' L')}" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
-function fig(p){const f=p.sex==='f';const sw=f?33:46,ww=f?25:33,hw=f?33:35,aw=f?14:19,lw=f?22:27;
+function fig(p){const f=p.sex==='f';const hv=p.heavy?1:0;const sw=f?33:46+hv*4,ww=f?25:33+hv*11,hw=f?33:35+hv*6,aw=f?14:19,lw=f?22:27;
  const [sx,sy]=p.S,[hx,hy]=p.H,[qx,qy]=p.head;let s='';
  s+=p.legs.map(l=>L(l,lw)).join('');
  let ux=sx-hx,uy=sy-hy;const n=Math.hypot(ux,uy);ux/=n;uy/=n;const nx=-uy,ny=ux; // perpendicular
@@ -20,6 +20,7 @@ function fig(p){const f=p.sex==='f';const sw=f?33:46,ww=f?25:33,hw=f?33:35,aw=f?
  if(p.hair==='pony') h+=`<path d="M16 -16 Q8 -36 -8 -32 Q-24 -30 -22 -18 Q-46 -26 -54 0 Q-50 26 -42 40 Q-40 12 -22 -2Z"/>`;
  if(p.hair==='back') h+=`<path d="M-24 -6 Q-28 -36 0 -36 Q28 -36 24 -6Z"/>`;
  if(p.hair==='backlong') h+=`<path d="M-30 -4 Q-30 -38 0 -36 Q30 -38 30 -4 L34 56 Q0 68 -34 56Z"/>`;
+ if(p.glasses) h+=`<rect x="9" y="-11" width="15" height="10" rx="3" fill="none" stroke="${p.glasses}" stroke-width="2.6"/><line x1="-14" y1="-7" x2="9" y2="-7" stroke="${p.glasses}" stroke-width="2.2"/>`;
  s+=`<g transform="translate(${qx} ${qy}) rotate(${p.tilt||0}) scale(${hf||1} 1)" fill="currentColor">${h}</g>`;
  return s+(p.extra||'');}
 function place(p,x,y,s,flip,o={}){const inner=fig(p);const t=`translate(${x} ${y}) scale(${s*(flip?-1:1)} ${s})`;
