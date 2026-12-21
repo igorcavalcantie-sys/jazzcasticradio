@@ -17,7 +17,7 @@ Textos originais no Google Docs pessoal do Igor (links compartilhados em 21/12).
 - Dá pra fazer uma série com nome próprio. Ideia em aberto, nada decidido.
 
 ## Ordem sugerida
-1. **A médica do Renegade**: Igor contando pra câmera, em 3 partes no Reels (WhatsApp / bar de jazz / carona). Não precisa animação.
+1. **O lobo solitário** (ex-"médica do Renegade"): animação ficcionalizada em 3 partes, narração em 3ª pessoa, sem câmera. Roteiro em `o-lobo-solitario.md`. Decisão do Igor (21/12): nada de câmera, e ficcionalizar ao máximo pra ninguém se reconhecer.
 2. **A visita**: primeira animação. Curta (~2 min). Igor faz as duas vozes (ele jovem e ele 10 anos mais velho). Visual em silhueta noir.
 3. **A arte de não fazer nada**: animação de talk show. Corte pro Reel: "E no que você pensa quando tá olhando pra parede?" até "nada".
 4. **Journey to the Stars**: peça falada pro Unwind, com as músicas tocando no ar. No Instagram, usar a biblioteca de música do app.
