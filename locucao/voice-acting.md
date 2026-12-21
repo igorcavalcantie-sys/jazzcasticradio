@@ -103,6 +103,14 @@ Vídeos-guia: `Referencia-Nosferatu-PT.mp4` e `-EN.mp4`, com cronômetro e o tex
 | 1:42 | O Conde. | The Count. |
 | 1:47 | “Você está atrasado”, disse ele. / “Já é quase meia-noite.” // E os dois sumiram na escuridão do castelo. | “You are late,” he said. / “It is almost midnight.” // And the two of them vanished into the darkness of the castle. |
 
+
+### Status Nosferatu (21/12)
+- Áudio gravado em Fortaleza com lapela (PT e EN, 2ª tentativa, com pausas boas). Rascunhos 16:9 montados e aprovados depois do ajuste de tempo (cocheiro 42,5s · carruagem 55,5s · castelo 67s).
+- **Reel vertical (38s), sem quadradinho com a imagem:** começa no Conde aparecendo no arco (montagem 82,5s → fim). Versões PT e EN.
+  - Legenda PT: "Você está atrasado. Já é quase meia-noite." Narrei o Nosferatu, clássico do cinema mudo de 1922, de F. W. Murnau. Voz: Igor Cavalcanti, locutor da Jazzcastic FM 88.2. Filme em domínio público. #nosferatu #locucao #dublagem #cinemamudo #terror
+  - Legenda EN: "You are late. It is almost midnight." I narrated Nosferatu, F. W. Murnau's 1922 silent classic. Voice: Igor Cavalcanti, host at Jazzcastic FM 88.2. Public domain film. #nosferatu #voiceover #voiceacting #silentfilm #horror
+- **Pendente (YouTube 16:9 com quadradinho):** regravar em pé, filmando, e acertar "head" (com o d), "Get in. // And the carriage", "ele apareceu. // Alto."
+
 ---
 
 ## Próximos da fila
