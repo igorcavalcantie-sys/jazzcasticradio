@@ -1,0 +1,13 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Oswald,94,&H00FFFFFF,&H00FFFFFF,&H002A1B1B,&H90000000,1,0,0,0,100,100,0,0,1,7,3,2,70,70,440,1
+Style: CapJ,Oswald,94,&H0012A7F3,&H00FFFFFF,&H002A1B1B,&H90000000,1,0,0,0,100,100,0,0,1,7,3,2,70,70,440,1
+Style: CapL,Oswald,94,&H00F2EBC0,&H00FFFFFF,&H002A1B1B,&H90000000,1,0,0,0,100,100,0,0,1,7,3,2,70,70,440,1
+Style: Pop,Oswald,140,&H0012A7F3,&H00FFFFFF,&H002A1B1B,&H00000000,1,0,0,0,100,100,4,0,1,8,6,5,40,40,0,1
+Style: Pop2,Oswald,116,&H00FFFFFF,&H00FFFFFF,&H001E3FB8,&H00000000,1,0,0,0,100,100,4,0,1,8,6,5,40,40,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
