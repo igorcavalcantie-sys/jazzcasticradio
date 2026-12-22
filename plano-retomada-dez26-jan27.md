@@ -143,7 +143,7 @@ Os horários são um ponto de partida. Depois da viagem, confira nos Insights qu
 | 18/12, 19h | Boa noite, motorista (carro, música Hot Heat) | ✅ agendado |
 | 24/12, 17h | Plantão de Natal (animação) | ✅ agendado |
 | 31/12, 11h | Virada do ano (**versão animação**, flauta Auld Lang Syne) | ✅ agendado |
-| ~~21/12~~ → 04/01, 19h | Entre faixas: Lucille (Lazy Boy Blues → Hurts So Good Blues) | não saiu em 21/12; remarcar para 04/01 |
+| ~~21/12~~ → 22/12, 19h | Entre faixas: Lucille (Lazy Boy Blues → Hurts So Good Blues) | não saiu em 21/12; postada em 22/12 |
 | 27/12, 19h | Funilaria Lataria Nova (batidas GTA + Yankee Doodle, US Navy Band) | ✅ agendado |
 | 29/12, 19h | Bright Side Car Wash (perseguição noturna + Aces High, Kevin MacLeod, CC BY 4.0: crédito obrigatório) | ✅ agendado |
 | 26/12, 11h | Reel ao vivo: O garoto de 18 anos (Fats Waller) | ✅ agendado |

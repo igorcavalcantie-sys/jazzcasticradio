@@ -5,12 +5,12 @@ Uma crônica animada em 3 partes. Narração de Igor. Ficção: **não divulgar 
 ## Agenda (refeita em 22/12 para ter post todo dia na viagem)
 | Data | Hora | Onde | Peça |
 |---|---|---|---|
-| Ter 22/12 | 19h | Reels + Shorts | Parte 1 · O orçamento (1:23) |
-| Sex 25/12 | 19h | Reels + Shorts | Parte 2 · O lobo solitário (1:37) |
-| Sáb 26/12 | 19h | Reels + Shorts | Parte 3 · A carona (1:18) |
-| Dom 27/12 | 18h | YouTube | Versão completa 16:9 (4:21) |
+| Sex 25/12 | 19h | Reels + Shorts | Parte 1 · O orçamento (1:23) |
+| Sáb 26/12 | 19h | Reels + Shorts | Parte 2 · O lobo solitário (1:37) |
+| Dom 27/12 | 12h | Reels + Shorts | Parte 3 · A carona (1:18) |
+| Seg 28/12 | 18h | YouTube | Versão completa 16:9 (4:21) |
 
-A 1 abre a série e a 2 e a 3 saem em dias seguidos. Nos Shorts, colocar o vídeo completo como "Vídeo relacionado" depois que ele subir.
+As 3 partes saem em dias seguidos (22/12 ficou com a Lucille). A Parte 3 vai ao meio-dia porque a Funilaria já está às 19h no dia 27. Nos Shorts, colocar o vídeo completo como "Vídeo relacionado" depois que ele subir.
 
 ## Legendas dos Reels
 **Parte 1**
