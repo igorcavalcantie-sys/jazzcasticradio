@@ -2,15 +2,15 @@
 
 Uma crônica animada em 3 partes. Narração de Igor. Ficção: **não divulgar como história real.**
 
-## Agenda sugerida (depois da viagem)
+## Agenda (refeita em 22/12 para ter post todo dia na viagem)
 | Data | Hora | Onde | Peça |
 |---|---|---|---|
-| Qua 06/01 | 19h | Reels + Shorts | Parte 1 · O orçamento (1:23) |
-| Qui 07/01 | 19h | Reels + Shorts | Parte 2 · O lobo solitário (1:37) |
-| Sex 08/01 | 19h | Reels + Shorts | Parte 3 · A carona (1:18) |
-| Sáb 09/01 | 18h | YouTube | Versão completa 16:9 (4:21) |
+| Ter 22/12 | 19h | Reels + Shorts | Parte 1 · O orçamento (1:23) |
+| Sex 25/12 | 19h | Reels + Shorts | Parte 2 · O lobo solitário (1:37) |
+| Sáb 26/12 | 19h | Reels + Shorts | Parte 3 · A carona (1:18) |
+| Dom 27/12 | 18h | YouTube | Versão completa 16:9 (4:21) |
 
-Partes seguidas, em dias consecutivos: quem gostou da 1 volta no dia seguinte. Nos Shorts, colocar o vídeo completo como "Vídeo relacionado" depois que ele subir.
+A 1 abre a série e a 2 e a 3 saem em dias seguidos. Nos Shorts, colocar o vídeo completo como "Vídeo relacionado" depois que ele subir.
 
 ## Legendas dos Reels
 **Parte 1**
