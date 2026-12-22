@@ -20,3 +20,10 @@ Música 1 terminando → Igor fala por cima da introdução da música 2 → mú
 > Desde então, / todas as guitarras dele se chamaram assim. / Pra ele lembrar de nunca mais fazer uma besteira dessas. //
 > A próxima é pra você / que também já fez alguma besteira por amor. / Aumenta aí. //
 > E não se esqueça: / você está escutando a **Jazzcastic FM**.
+
+### Legenda do Reel (Lucille)
+> Todo mundo correu pra fora. O B.B. King correu pra dentro.
+> Em 1949, num baile em Twist, no Arkansas, ele voltou pro salão pegando fogo pra salvar a guitarra. A briga que causou o incêndio? Era por uma mulher chamada Lucille.
+> Desde então, toda guitarra dele teve esse nome.
+> Aumenta aí. E não se esqueça: você está escutando a Jazzcastic FM. 📻
+> #bbking #blues #lucille #historiadamusica #guitarra #jazzcastic
