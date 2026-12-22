@@ -152,3 +152,14 @@ Os horários são um ponto de partida. Depois da viagem, confira nos Insights qu
 | 03/01, 18h | Reel ao vivo: Uma música, duas cantoras | ✅ agendado |
 | 17/01, 11h | Reel ao vivo: Armstrong chega a Nova York | ✅ agendado |
 | 19/01, 18h | Reel ao vivo: O jazz sobe o rio | ✅ agendado |
+
+### Programados em 22/12 (na viagem)
+| Data | Vídeo | Instagram | YouTube |
+|---|---|---|---|
+| 22/12, 19h | Entre faixas: Lucille | ✅ | ✅ |
+| 25/12, 19h | Lobo solitário, Parte 1 | ✅ | ⏳ falta |
+| 26/12, 19h | Lobo solitário, Parte 2 | ✅ | ⏳ falta |
+| 27/12, 12h | Lobo solitário, Parte 3 | ✅ | ⏳ falta |
+| 28/12, 18h | Lobo solitário completo (YouTube 16:9) | — | ⏳ falta |
+| 02/01, 19h | A visita | ✅ | ⏳ falta |
+Legendas: `cronicas/lobo-solitario-publicacao.md` e `cronicas/a-visita-publicacao.md`.
