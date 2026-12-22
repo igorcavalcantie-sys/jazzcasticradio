@@ -55,7 +55,7 @@ RISOS. João tenta falar, gagueja, desiste e ri mais.
 
 APLAUSOS.
 
-— Eu sei. Eu também era assim — diz Liam. — Mas a cabeça precisa de um quarto vazio, sabe? Um lugar onde ninguém te pede nada. Sem isso, você não aguenta nem a si mesmo. Imagina os outros.
+— Eu sei — diz Liam. — Eu também era assim.
 
 Por um segundo, ninguém ri. A placa demora a acender.
 
