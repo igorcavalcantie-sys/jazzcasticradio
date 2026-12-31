@@ -1,7 +1,7 @@
 # Jazzcastic FM 88.2 — contexto permanente
 
 **Jazzcastic FM 88.2 — Música, cultura e história.**
-"Uma rádio imaginária que deveria existir."
+~~"Uma rádio imaginária que deveria existir."~~ Aposentado (31/12/26): a rádio existe e está no ar, não usar mais.
 
 Rádio online independente criada por Igor Cavalcanti (fundador, locutor, diretor criativo).
 Curitiba/PR · Plataforma Taaqui · https://jazzcastic882fm.site.radio.br/
